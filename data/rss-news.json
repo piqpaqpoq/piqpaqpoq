@@ -1,7 +1,335 @@
 {
-  "checkedAt": "2026-12-14T23:00:24.996924+00:00",
+  "checkedAt": "2026-12-15T05:25:09.702382+00:00",
   "days": 7,
   "items": [
+    {
+      "id": "814622056649aa9db21b",
+      "title": "[12/15 오늘의 새상품] 풀무원 ‘폴리페놀 풍부 국산 소만콩 나또’, 하림 ‘2026 연말 선물세트’, 정식품 ‘베지밀 꼭꼭 씹히는 애플망고두유 2027 시즌그리팅’, 면사랑 ‘냉동간편식 파스타’ 2종, 풀무원푸드앤컬처 플랜튜드 ‘겨울 신메뉴’ 5종, 이디야커피 ‘홀리데이 시즌 음료’ 2종, 공차코리아 ‘브리또’ 3종, 설빙 ‘말랑찰떡 생딸기설빙’",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201892",
+      "source": "식품음료신문",
+      "publishedAt": "2026-12-15T11:07:51+00:00",
+      "category": "food"
+    },
+    {
+      "id": "fea85576602cbdd974d0",
+      "title": "실증제 2년차 숙취해소제 시장 재편…‘임상 데이터·비음료 제형’이 승부처",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201862",
+      "source": "식품음료신문",
+      "publishedAt": "2026-12-15T07:53:00+00:00",
+      "category": "food"
+    },
+    {
+      "id": "aad45bfbafb5e7aad638",
+      "title": "“홈파티 수요를 잡아라”…식음료·베이커리 총력전",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201843",
+      "source": "식품음료신문",
+      "publishedAt": "2026-12-15T07:52:00+00:00",
+      "category": "food"
+    },
+    {
+      "id": "c48e5e7e1f24308b8ae1",
+      "title": "GLP-1 비만치료제가 바꾼 미국 식탁과 K-푸드의 해법-제이 리(Jay Lee)의 미국 통신(185)",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201775",
+      "source": "식품음료신문",
+      "publishedAt": "2026-12-15T07:40:00+00:00",
+      "category": "food"
+    },
+    {
+      "id": "0b01035e3dc4f8c91c87",
+      "title": "[뷰티 트렌드] 에이블씨엔씨 미샤, ‘글로우 하이드로 그립 프라이머’ 출시 外 - 베이비뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nYkJYQzNUMzlMQlo4TFpvc0hjX25TRGk3MG1ZWWpoRlVQLVFtQUF2MDZUU3hCNjFzcXYtRnZramNNYlBjTGRRYnF4Y25JTXRIWUpyUmp3dDdPVzd1OVdVMFcwc01oV1ZBdzYteA?oc=5",
+      "source": "뷰티 신제품 뉴스 검색",
+      "publishedAt": "2026-12-15T05:13:33+00:00",
+      "category": "beauty"
+    },
+    {
+      "id": "b7841f0947b8d799c42c",
+      "title": "클라랑스, 신제품 ‘엑스트라-퍼밍 넥 앤 데콜테’ 출시 기념 스파 이벤트 성료 - 뷰티트래블뉴스",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN3h2cnhHVkxLSUZVWHNYZUx0cWg2X1pTOEJsOUNFanpuR1VsMjNsRVB5dkZqeTM0TmctbVZ1VkI2U0lLV3FLRFVRaGdLbGcwdmRMZGh5ZWVOaVktb3czczVxLUljQWN4N1NZVGU2RlpUdXM0S2tsc0NGRjJWS2dXOGZiYTBUZXpoTW1TcEZB?oc=5",
+      "source": "뷰티 신제품 뉴스 검색",
+      "publishedAt": "2026-12-15T05:12:13+00:00",
+      "category": "beauty"
+    },
+    {
+      "id": "73706dd1cfeb33fb7cdb",
+      "title": "트리니티항공, ‘우리 동네 할인’ 프로모션 실시 우리 동네 하늘길로 국내부터 해외까지…지역 공항 혜택 마련 - 오늘경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42OXlKVUtWZlpMS0VwMDBqX0ZJWlRBaVJrNmU4Zm1OcUQ3SHl5eWdIV29RSDlLMXJFWGg1OXBTdm5wS1VPcmppU3dQLU1KWWhrQjBxWXBpMGpMREpKV0w5NHlUQzlOWHcwRTJWZjRMY2YyY1E?oc=5",
+      "source": "여행 할인 뉴스 검색",
+      "publishedAt": "2026-12-15T05:11:01+00:00",
+      "category": "life"
+    },
+    {
+      "id": "ac04c197ced30149d40d",
+      "title": "관광지 할인에 무료 짐 보관까지…앳홈트립, 자유여행객 공략 - 뉴스퀘스트",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvSGMyV1dqTDJXeDlWMVhuSlM5NmFLLWE0U1pTeFFubHZRVlZmUGlqUjdKSUkxbFV4ZTc0RVp3RGd6MGFZTnlsWkdGRlowYUE0Yy1fRU96VXBIdEM5dlR1RlI4MzEyY0pIajFaYmtoWQ?oc=5",
+      "source": "여행 할인 뉴스 검색",
+      "publishedAt": "2026-12-15T05:07:58+00:00",
+      "category": "life"
+    },
+    {
+      "id": "cf47cd98fa106a6fd16f",
+      "title": "中 도우인 색조·향수 신제품 10위권에 K-뷰티 4개 브랜드 진입 - 서울경제TV",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1heTh5bDF6bmp4Q3pMWGNoLUtSUEFEaGdJb1hNU3ZtRURZWFFSSXRvNFkxX2R2bXhROHNXVmF5OXlQZkNpRzFlRDBnelplUnN6YWVzakdWUXV0alBvel9DUzd3MDA?oc=5",
+      "source": "뷰티 신제품 뉴스 검색",
+      "publishedAt": "2026-12-15T05:07:15+00:00",
+      "category": "beauty"
+    },
+    {
+      "id": "67d69a957a88377dd4a2",
+      "title": "KT, ‘모두의 AI’ 서비스 명칭 ‘이음큐브’ 확정…지니TV·100번 전화 등 생활 접점에서 AI 대중화 본격 추진 - 뉴스티앤티",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4OVY1dXY3eWZ0Tm56YkNQR3RkYnFCLW8wQ05WY2hkVGlaVnF3VmxlajFOQ3dyeXhNZ012YXdyWHRjTXdsYTV2U09jOWZ3S0F3U0V1QWF5ZHd1U2JwTnZCRXdvMW5VTFNiVnc?oc=5",
+      "source": "생활 혜택 뉴스 검색",
+      "publishedAt": "2026-12-15T04:55:48+00:00",
+      "category": "life"
+    },
+    {
+      "id": "5f62cc98288a1c903042",
+      "title": "[달라지는 것] 전화 한 통이면 AI가 KTX 예매까지…국민 AI 시대 열린다 - 베이비뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5paU1aZXJocWF3ejJrM2F5QnNoU1VzazFEbnFieTlFOEJaVmpCRF96dlV5ZFc5ODVKcjhSc19NZHk2cFVubWRHdzctSFJfTDVFRFRaZmdTZkRWMTA2MGlxcnBTMnUyNTJMbHVhTQ?oc=5",
+      "source": "생활 혜택 뉴스 검색",
+      "publishedAt": "2026-12-15T04:34:01+00:00",
+      "category": "life"
+    },
+    {
+      "id": "1e8f6f7637704cd0e9d6",
+      "title": "“연말 홈파티 디저트 고민 끝”…세븐일레븐, 대만·일본인기 먹거리 출시 - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1yYjFmdEtFYXFUZE9PTFVTV3VtMWFNQzR4S2pvUjNtUW5iTkJuVW1YajB6MElQZ1ZIX2pDWUI0eHM1M2pScVE?oc=5",
+      "source": "디저트 출시 뉴스 검색",
+      "publishedAt": "2026-12-15T04:01:54+00:00",
+      "category": "food"
+    },
+    {
+      "id": "43aa8251ca1aa3f51e00",
+      "title": "미샤, ‘글로우 하이드로 그립 프라이머’ 출시 - 주간신문씨엠엔",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNckJoZUhKeEtQWkhJcHAzWXItajBvNjh0VFRjTXRuSlJ3MkRMTkY0UmVFLXYxZERaaVl4UFlrM2xFRVpvd3JvZ0tmVlBTMTJvZmJSRlJhY19DU2dqX1phdjQxX2Y3SDBhY2lZ?oc=5",
+      "source": "뷰티 신제품 뉴스 검색",
+      "publishedAt": "2026-12-15T03:35:22+00:00",
+      "category": "beauty"
+    },
+    {
+      "id": "231b491a3eaf22c47266",
+      "title": "전북 여행 가면 무조건 발급받으세요, 10만명 돌파한 ‘전북사랑도민증’ 혜택 쏠쏠 - 천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OaHN6cjRXQnlMdTBqY0JuMnpkVVVqdjFpX3ZKazhwT0lJa2xJaFJQdkh0dnZydFdUeGdHYkV4VU9jVnB3bTc0WkdhYmVCVktFSU10eVNGeVFKMVBqdnFLTVhYMWt4R1BMSHc?oc=5",
+      "source": "여행 할인 뉴스 검색",
+      "publishedAt": "2026-12-15T03:29:32+00:00",
+      "category": "life"
+    },
+    {
+      "id": "24ee5b1cef35af77d525",
+      "title": "2027년 설 연휴 기간 응에안 여행 상품을 찾아보세요: 다양한 서비스가 40~50% 할인됩니다. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU0hycFZmRWp2V2w5ZWMwQ0ZrNzltemNCRGVlZ05hN2dVMEhfMjZWWk1HeTVqQkc0TFcxMXMzekhfeUgyWmtqOFVoRmxzN3U1Y29panE2VGdnQTJXeWs4Ti1JR0dVX1h6dGs0NngyX0lyUFZaR2pmX1BqOC1PblNHcEVCYkRKd0k3WnZnU1k0SjM0UTRJLU5fZkdn?oc=5",
+      "source": "여행 할인 뉴스 검색",
+      "publishedAt": "2026-12-15T03:23:56+00:00",
+      "category": "life"
+    },
+    {
+      "id": "5f7be71891b09924fd65",
+      "title": "이너뷰티 마케팅 전쟁, 셀럽모델 vs 크리에이터 - kmjournal",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FQXdlWHFQclNjcVNNUUU0NlZ2ek9XNFB3cm1qUm8wZWI0LTF5VGNsYmZYb0JuMHJRWlR2TTNuVGpTbFdkQlIyUzVkRlFiOXBXeXNLRjlldnpNRXJDWnVzNFNoTXkyQnBsYjhz?oc=5",
+      "source": "뷰티 신제품 뉴스 검색",
+      "publishedAt": "2026-12-15T03:14:14+00:00",
+      "category": "beauty"
+    },
+    {
+      "id": "a479b1cd78033da4c5b6",
+      "title": "\"할인부터 교통비 환급까지\"…카드사, 해외 여행객 잡기 경쟁 '가열' - 뉴스웍스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JY284SnZ4STV0U1dadHJCS0tLRllpTGcyT1cxbW5zSFBqc0dOdUZDZGoyOXNWeG5SbTF1VEk4amh6TnNUc1I3RUpKekxVOVJXX05pTmNsSV9Pc3d2eXpFaU91cFI4UGJBa2w5eDhnVdIBc0FVX3lxTE9OczVoaWpPZGwtY1lTTFRrN0h1ZTJ2ZjliU2VXSW84SlROYXhHSG12MWEzRHpPQ3RqWVFvZmlvQjI1RS16dV95ZGZ4bzlyX0xKX3Axcnc5cnNFWmYzbUduV0g0aXM2WVFXUlBDMVNvYnhHWFk?oc=5",
+      "source": "여행 할인 뉴스 검색",
+      "publishedAt": "2026-12-15T03:02:22+00:00",
+      "category": "life"
+    },
+    {
+      "id": "f64f0c4784515e779713",
+      "title": "클라랑스, 48년 넥케어 기술 담은 신제품…스파 행사 개최 - 한국섬유신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PWVpya05WZW4yaXg0NHFTMDZxZGhXYXhtN19FbG1rZ0M2LVZCdmtqZDVldFMxalRLVXBOT2VKZHJJTVJOQS1RODFHQUE5VEwtUzU3ZWszM3AwdGJGTUZzREdaVzBOUHlp?oc=5",
+      "source": "뷰티 신제품 뉴스 검색",
+      "publishedAt": "2026-12-15T02:49:02+00:00",
+      "category": "beauty"
+    },
+    {
+      "id": "2a940817b111d27d1dbc",
+      "title": "KT, 생활밀착형 국민 AI '이음큐브' 선봬 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByYVZINVN1Y09tUnJHSzVVdGtaM3FXLVlUSHRqWlBGX2p1TnlVZWJXeFVLM3lUNUlINWFud3ZwdlNBenpZUzQ2Rmt1WDE5SWFEUDd0dE53?oc=5",
+      "source": "생활 혜택 뉴스 검색",
+      "publishedAt": "2026-12-15T02:42:20+00:00",
+      "category": "life"
+    },
+    {
+      "id": "8ae3d4bc2d53868c000a",
+      "title": "마이브라운, 펫보험 보장 넘어 사전예방으로 서비스 혁신...생활밀착형 펫보험 대중화 '주도' - 녹색경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtbjBZS2pSY0t1aXVuTlJid0w3bjNKZjBna0h4VTBQSk1kUU1FRVJFNjZqYlNtUmpCYlVKWW9ZOGFNUTFOQVBta3d3NEZUT3VlZm9ReHpjNG9kRVhuTEhNSUd3NXg5eTg?oc=5",
+      "source": "생활 혜택 뉴스 검색",
+      "publishedAt": "2026-12-15T02:35:00+00:00",
+      "category": "life"
+    },
+    {
+      "id": "bcf271816489ad84c553",
+      "title": "컴포즈커피, 인기 디저트 ‘초코 바게트’ 상시 판매 전환 - BBS",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUM3lfWmZab0ZjVlU2UkFCbTBmdE5TWGxtUnNORTljd2lSTlpUNzhyX1JtMWxFenREWnBsY0JSOW8xOVFac0ZKWEo1UmdWTkxQWmpvTS1scHVKX1YwbkpFbzlWUVVxRWhrQ24w?oc=5",
+      "source": "디저트 출시 뉴스 검색",
+      "publishedAt": "2026-12-15T02:24:30+00:00",
+      "category": "food"
+    },
+    {
+      "id": "2bdbc5d95eb521f201ae",
+      "title": "[현장] \"통합 뷰티 생태계 만든다\"⋯에이피알, 전문 의료기기 1만대 판매 목표 - 아이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XUTNpa21MZG1EaFdxSEtSSzMyUmJGY25nSzNhdEZBZ0xsajN1SXRudm42Mm5nb0s2NkdBYmxnS0lhbmpUTVBjWXlZbw?oc=5",
+      "source": "뷰티 신제품 뉴스 검색",
+      "publishedAt": "2026-12-15T02:22:53+00:00",
+      "category": "beauty"
+    },
+    {
+      "id": "1db2fd6fb575d69b45bc",
+      "title": "광주대 앵커사업단 성인학습지원센터, 생활·경제 역량 강화 특강 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJcm1MMFUtejEzLVZwaTI3MGNvbmVrUC1JTTZfQ2xQVUdMMUczSktmRjBZLWQtWGVpWGEwdWZsNndHWkVycDMyMDNOTlp2dw?oc=5",
+      "source": "생활 혜택 뉴스 검색",
+      "publishedAt": "2026-12-15T02:19:58+00:00",
+      "category": "life"
+    },
+    {
+      "id": "1780ded8346a0b793d74",
+      "title": "AI가 전화 걸고 혜택 찾고 열차 예매까지…'모두의 AI' 상자 열렸다 - 스트레이트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhN29jQjc3c29IYzRyVHY0T2MtbTR5QXpOQmdHNDQzQjF1SDJzRkZMb3hTVFB0TnJLWFgwd2dxdUpELV8tY2VuRlVkTjlDSnBpSEpfQ2xUaFJDN2V5RkdqWmZsa0lFUjlQZHhtaGZoQ3RqLUnSAXdBVV95cUxNZkhVejUtSjF1cUhVMkd0QVBsekVLUHdwOE45X29BMGFnTm5BQWVLQ1MtZzZQUFhRc2EyRHR5MmEzQUFLRS1WWmVTbmZDdWJsWXdzdVJJSzlNaFBkMFBMeWtNWGFYbVdWbG9DSEZzWlVEbWRxRGZGQQ?oc=5",
+      "source": "생활 혜택 뉴스 검색",
+      "publishedAt": "2026-12-15T02:18:00+00:00",
+      "category": "life"
+    },
+    {
+      "id": "f661a6adb664a38c9501",
+      "title": "도루코, '웨이브온 크림라떼' 쿡웨어 출시 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aa21iWmtEN0lHLVFoN0lwSHJ6cEZTUlJjMnNMaUY5NElRV1R5VjJSZmZnYmVxM3lGZlFkdlBfN3RmaV9xMmdRZVpwQ3pTdw?oc=5",
+      "source": "생활용품 신제품 뉴스 검색",
+      "publishedAt": "2026-12-15T02:15:10+00:00",
+      "category": "life"
+    },
+    {
+      "id": "65083b83995454ba2467",
+      "title": "이디야커피·설빙, 연말 시즌 신메뉴 출시…겨울철 음료·디저트 수요 공략 - 이코노뉴스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YLUhMTFprSUJtUlc3QkxJbXFHSGVxTTRDc0I0Yk5obFdWVy1EZ0VZQTNXRkM2Q2hTeTVMcFlsOUh1eFJkLVVzSmp0OU9jYjFBNkNmeWMzUlJMVUhPTVotbGM0WF85UlhBYzhzeGxWZw?oc=5",
+      "source": "카페 신제품 뉴스 검색",
+      "publishedAt": "2026-12-15T02:08:18+00:00",
+      "category": "food"
+    },
+    {
+      "id": "63d497b8a9900ff992ca",
+      "title": "[모두의 AI] 전화·문자·메신저·TV로 AI 쓴다…'모두의 AI' 15일 첫 선 SKT·카카오·KT 참여…앱·웹 없이도 익숙한 채널에서 AI 이용 KTX 예매·증명서 발급·한글 문서 편집·공공시설 예약까지 지원 생활정보·맞춤형 공공혜택 안내…15~30일 국민체험단 운영 [출처] 대한민국 - AI넷",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5SLVF1MzVDSm8xMFBKaG1MaFQ0SWxmN3BmNG9HOGZrb2w0eVNqdzZ6eVVhVGJsTm1FUFIxNThHYXY?oc=5",
+      "source": "생활 혜택 뉴스 검색",
+      "publishedAt": "2026-12-15T01:56:00+00:00",
+      "category": "life"
+    },
+    {
+      "id": "f3608c154a13d4dd63bc",
+      "title": "KT 컨소시엄, TV·전화·포털 넘나드는 ‘이음큐브’ 15일 출시 - 위런치",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JRlN6VU9xdUhUZE0tcWlhR1RFa2ZnYWZGSkIyWEtSa1pDWlc2LWNZNWVuUV9IZ3p0aEtzVXl2VzI3dU4wN2JXMlgzWlFtckszQzF3UFJXRHZUbTgweHJxQm9mdEw?oc=5",
+      "source": "생활 혜택 뉴스 검색",
+      "publishedAt": "2026-12-15T01:48:38+00:00",
+      "category": "life"
+    },
+    {
+      "id": "5a156e1802bd383ed63a",
+      "title": "KT 컨소시엄, '모두의 AI' 이음큐브 15일 출시 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tcUFwaFY2WkEzWUhqMTJLRTNmQU1jTTRTV3pXN0RIZmg5X2tXTHVyanFpU1pfRzAtWnVsbEZuYmZiMHRjSTRyalFhMk5NZw?oc=5",
+      "source": "생활 혜택 뉴스 검색",
+      "publishedAt": "2026-12-15T01:42:08+00:00",
+      "category": "life"
+    },
+    {
+      "id": "81368e4122c4ba2acc6e",
+      "title": "동원F&B 뷰틱, 김무비와 공동개발한 이너뷰티 신제품 출시 - 한국IT산업뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GT0ZjYWtobVo1emdTVl95RGFUUEp3M09SRnExbjlVSjYwT1ZpOE00RnNHbmtvcTJyQkk2VnBwVzlERU15QXVVc05ZdUZxUQ?oc=5",
+      "source": "뷰티 신제품 뉴스 검색",
+      "publishedAt": "2026-12-15T01:30:00+00:00",
+      "category": "beauty"
+    },
+    {
+      "id": "026e1e72322eeab2825c",
+      "title": "CJ올리브영 글로벌몰, 월 이용자 900만명 돌파···주문액 54% 증가 - 직썰",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFaGEyWDRyOE02dk96UVlveWNJanZEVXkxbTlQTzE5Q1YyVUtzQUdoTlRpZEpFV08wc1RMdzRfSHZHUHc0UDNHZTJkaDVHNVFRY1J4aC1GQ0hlX2Zxb29XVm1jUzJZU1c20gFsQVVfeXFMT3FQUFJEaVB1Qk9mQ0ZVcGdvTWJEd2RYOHltSzR2TU9pLVB3QXJ6MURCTlZaZXlsbmtzbE01NnJybHVwbWl5U2JManZPek52Y0ZyVDZ2QVdUSHF6Z0ZVSnBNeEpPeFZYMlU1UVN4?oc=5",
+      "source": "올리브영 뉴스 검색",
+      "publishedAt": "2026-12-15T01:16:16+00:00",
+      "category": "beauty"
+    },
+    {
+      "id": "2e7ba6af91b40e468dc6",
+      "title": "이디야커피, 겨울 신메뉴 ‘메리베리 말차·홀리데이 애플뱅쇼’ 출시 - 푸드투데이",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GTHZWcGs5VVdHRjdtMHFGRmU3ejlYdEtWZFdxTlZ3VjJ5MFlnakZpYTRBSTNvM3JaVURiNlh1MHZ3ZmZaVTlNT1JZXzRLa3Q2bnY1clEwOHVvSGdpd1FuaHRsYm85dw?oc=5",
+      "source": "카페 신제품 뉴스 검색",
+      "publishedAt": "2026-12-15T00:58:06+00:00",
+      "category": "food"
+    },
+    {
+      "id": "0f082ff004df3792c521",
+      "title": "생활용품도 취향의 시대···오호이(ohoy), 디자인·실용성 갖춘 신제품 출시 - 이넷뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LdFk5M2owMWp2ZVNNNUtGbVdEX0M0MmxDYTgtaTBDX2puUlNjSFFibVVXa21CZWZqNTlUYU5rYXg5Zi1Ka2xNa3dyTV9xU1FrYTdSZzJIOG5EaDJaYnk5Z292ZS1PY3BQck5lQ9IBcEFVX3lxTFBHVk5kc250WFVQWklhZUZ3SUxXaG1rUm1FUGpzaHRyYnpuZGRqZG5NbTVSVmtqMDZHZUlMVFZjdV9yemMwc3EwQl9zcURMUlByS1dSMHFNS2ptMUotT3ZCR0Y4NmFZcWttcUNyNlJReUM?oc=5",
+      "source": "생활용품 신제품 뉴스 검색",
+      "publishedAt": "2026-12-15T00:58:00+00:00",
+      "category": "life"
+    },
+    {
+      "id": "f933b69e68c8d0e771cc",
+      "title": "크리스마스·연말 먹거리 경쟁 뜨겁다…식품·외식업계, 겨울 신메뉴 총출동 - 나눔경제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rLTJsZlRHZUZZeUx0eDdDOXJiX1pTQTFnMVl3YmUtV0RtU3NLanFBVU5QX2JvVm1Yekd2ekJUQjVSQXlZRzY0Wjlid0NtZEc5TldweGM0eEktd0M5UXktOXVDSVNkRFJ3RGVRWA?oc=5",
+      "source": "디저트 출시 뉴스 검색",
+      "publishedAt": "2026-12-15T00:56:29+00:00",
+      "category": "food"
+    },
+    {
+      "id": "6c8b0d130e24e5204ae6",
+      "title": "\"간편하게 즐기는 연말 미식\"…외식·카페업계 '겨울 입맛' 공략 - 지피코리아",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtWGpMQ0tvaVBIRXlSa0daQVBOeVg0SU9hSnp3bjZSaE1maVVDZ2xRN2JPblFjM0xrRmJEUGROVGdUZXpFeTVCaXNTVlo5aThtcXBFb1pMWFVIOHYtemdXRXF3V0tra3dtRFE?oc=5",
+      "source": "카페 신제품 뉴스 검색",
+      "publishedAt": "2026-12-15T00:37:38+00:00",
+      "category": "food"
+    },
+    {
+      "id": "9b09eada518405791b85",
+      "title": "KT, 국민 생활 속 AI 시대 연다… ‘이음큐브’ 정식 출시 - 현대경제",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04RDVZTmxEbzlyTndzeDZuQWt1RGh5QXBSZS1NWGc3U1BzZVZwYTFRNlp1d3BCNDRCUC1uLUIyODVYVDdTal9VSmpDM3NTZERkQ2ROZU83UHlqX1g5ZVNBNXJPZTBNRGRmZzBJ?oc=5",
+      "source": "생활 혜택 뉴스 검색",
+      "publishedAt": "2026-12-15T00:37:30+00:00",
+      "category": "life"
+    },
+    {
+      "id": "edbb226b89e2b28b2c6c",
+      "title": "도루코, 세라믹 코팅 적용한 주방용품 신제품 선봬 - 비욘드포스트",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oV3VDcHNrNkdoMF9FLUdlRXVXdWM0MUlBTVVQQU8yTTZCaHVkQVVKSG9LdkhSdjFORWRNYnhLTmt5UWJidkp3TGh1U2pid2FQeDRob1hNYWRMMGVIX2JoM2xxN3IxTHpaTnBmbkplS1h6RDQxdnNRc1N5cWk?oc=5",
+      "source": "생활용품 신제품 뉴스 검색",
+      "publishedAt": "2026-12-15T00:30:36+00:00",
+      "category": "life"
+    },
+    {
+      "id": "e39d7a795a262cb200ef",
+      "title": "설빙, 생딸기설빙 흥행 이어 ‘말랑찰떡 생딸기설빙’ 출시 - 비욘드포스트",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZZG40SkIxTHdsVVU4NnBUX3JXcFkwOTFwZGpaUTJzUkVFN3NQTGUwZlJqdTBXQXBrVlpYMlBOLTVCOTBtbUM1WnAzMTkxTGtoV0V1WkJCT0hQajhqWEhiaXZGWG1fc1p5bzl4UDJ5T1dPUjc3VHM1M0ptaDU?oc=5",
+      "source": "디저트 출시 뉴스 검색",
+      "publishedAt": "2026-12-15T00:18:12+00:00",
+      "category": "food"
+    },
+    {
+      "id": "424c7f7fbe96107bf406",
+      "title": "연말 디저트 경쟁…이번엔 ‘머랭롤’에 꽂혔다 - 에너지경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XRHo1V2NZVGtTNW5ob1VqWUY0am5rYy1fN2RSRUFQNFE3RS1nRDhxS2FzS2tvcjh0ZnhFT09URU5nTExjeGJGYllYa0dOZGp2Y0lab2ViaXR6WGV5eHBVeUJNYw?oc=5",
+      "source": "디저트 출시 뉴스 검색",
+      "publishedAt": "2026-12-15T00:15:00+00:00",
+      "category": "food"
+    },
+    {
+      "id": "7a8eb84fb2afda666ae7",
+      "title": "[신제품] 풀무원, 국산 특등급 '소만콩' 담은 프리미엄 나또 출시 - 맥스무비",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YX3dRRFVjMDJNSWo4elBPZjJBcmZDcHJDT0hGZ0VwQTNVWE9sTDE5TnhKSnNaMmhaaWc0WUtVdFVITVl4NmUyVEljelU3MjFTQ0Y1N0VrY3E3TkpuMzlMRHg0dDhza3kyX2E4?oc=5",
+      "source": "뷰티 신제품 뉴스 검색",
+      "publishedAt": "2026-12-15T00:10:53+00:00",
+      "category": "beauty"
+    },
+    {
+      "id": "689d794c9f1df7d596e5",
+      "title": "TV 보다가 묻고 전화로도 대화…KT, 전 국민 AI '이음큐브' 출시 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oRmkxdDNqd1RfMXBtYW8yb3YzcXRMMGZCV1dwYmxOOE1OSkM4NGJ4OVdjOGJSOEoyaFNlRzc3XzhfMXBWREN4VzVjWUx1dmxvQldsVVFDU3Eyd0dlcl9Tb9IBeEFVX3lxTE5QYWR6ckVHN0JpSEtrR3g2b2k0TTJxcW80S1N5eGcyOWgyMlg3QXZhUHFxdEpNazgzZmNzSG04TlEyZnZGRW5WVm1ITmtSb3N6NlN2LUtSQXFZSUxsclpCZGU2VkRvbGtsazRCQUpNX2t5bEdfVnp4VA?oc=5",
+      "source": "생활 혜택 뉴스 검색",
+      "publishedAt": "2026-12-15T00:10:34+00:00",
+      "category": "life"
+    },
     {
       "id": "2f6c14dbb1f6ecea81bb",
       "title": "항공편 부족한 사이판…올겨울 부산발 전세기로 수요 발굴",
@@ -16,6 +344,78 @@
       "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500893",
       "source": "여행신문",
       "publishedAt": "2026-12-15T00:10:00+00:00",
+      "category": "life"
+    },
+    {
+      "id": "8a583b1d09bae898332c",
+      "title": "“TV, 전화로도 만나는 AI 시대 연다”...KT 컨소시엄, ‘모두의 AI’ 이음큐브 정식 출시 - 데일리e뉴스",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMTV0V0ZqUVY0a2FVenJSRDBXOU1JUjJkaFM5dnFtS25DYllxRkdVRFVCMVpFUHNIcHJRMk03c2hzRGhreEt2SV9NVXpkSnFGZ1MydDJybFNBZTZWNVVIbGVTTlQzb1BoOHNGZDZrZzlYako2X3hybl96bjJJVmZWTEpLaDJ3S3hFR1lXZ0g4RUtnMEU2UWRz?oc=5",
+      "source": "생활 혜택 뉴스 검색",
+      "publishedAt": "2026-12-15T00:10:00+00:00",
+      "category": "life"
+    },
+    {
+      "id": "eb55f6dcdaafec1c49fe",
+      "title": "앳홈트립, 자유여행 맞춤형 관광패스 ‘픽패스’ 리뉴얼 - ABC뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDOGZkNEVrd2NxTl9qZjNpX2hXMTdHR2RIWG96UHBkY1pSNVgyZU50WjJFSUt4eFVlLVFTUGdBdUN3M3NaRU1udkcxM1Vvb3BWLXdDMENJbEV1SWJaOFRwNV9Db9IBZ0FVX3lxTFBYMXEyVVd2b3IzeDhjbVRwU2N2TFAzNmNHdnZBZ3ZQNl9qZUNiRUlmbVk5QTAySm1zZ0NOYWowSXFzY0pJS05GN0NJZVhsc2t1cEVkTW5zR2k4VExSNkh3d0I3SnZwMVU?oc=5",
+      "source": "여행 할인 뉴스 검색",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "category": "life"
+    },
+    {
+      "id": "84c54c76752dc4e4daf0",
+      "title": "CJ올리브영, 글로벌몰 회원 600만명 확보…美 오프라인 매장 확대 추진 - 청년일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81T1Y3d3ZyY2tFcnhWaVhWY2ZJZUY2YzZYcThJdEppVjByZ1M4MDRHWlJnZ3FTZEltM3VIazdnNlFMYkxQZ05kRllyTE55ZW5uNXFnQXpiSmJ5WUNra19jaHpocHB6LWc?oc=5",
+      "source": "올리브영 뉴스 검색",
+      "publishedAt": "2026-12-14T23:54:06+00:00",
+      "category": "beauty"
+    },
+    {
+      "id": "ec0a19ea071fe5bcad8b",
+      "title": "트리니티항공, ‘우리동네 할인’ 프로모션...지역공항 혜택 - 싱글리스트",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sU0JZVDVoMHdLV2poWGIwMEdUYTZUX3BEdFpSTE1yaUJiSWd5TzJJV1lhYkdORFR2N2ZjU3AzQzJnRFFLaXNnOXB3T1pkYzhNWl9CVzlLd09ySlJvallRbmNsc29DZw?oc=5",
+      "source": "여행 할인 뉴스 검색",
+      "publishedAt": "2026-12-14T23:36:09+00:00",
+      "category": "life"
+    },
+    {
+      "id": "f3bfc846cdb519b13c35",
+      "title": "TV·전화·포털서 바로 쓴다…KT 모두의 AI ‘이음큐브’ 15일 정식 출시 - 더퍼블릭",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkako2WUdKQmRwLTJpNUFtZFMtTGFxRFRVVnVWZzZoUVNaaU4yVmJmVVFMTGJubmp1NEpRaFR1LTdjVTVQNDBJUURFZXpjM242eHNfRWloRHR3WmZtNkJTellreXFOLVlJWjl30gFvQVVfeXFMUEgweW5ZT3FsOTlmejV6dWc3UnNOVWNkNDdYalhVM05OX3o4N2ppUWRkUEJsTGdtZnFBbnR4b19nZFIyQmRtelltc0Jad2lSaGNRc0FKNEtCQTRvWXR6Z3dkZzk2OXh4R1A3TUZJU1pF?oc=5",
+      "source": "생활 혜택 뉴스 검색",
+      "publishedAt": "2026-12-14T23:27:58+00:00",
+      "category": "life"
+    },
+    {
+      "id": "6fdc028a659f22f9507a",
+      "title": "11번가, 하나투어 협업 해외 인기 여행상품 특가전 진행 - 뉴스후플러스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VbkoyZUZwVnIyN2NOYVpqelRHTEx0MTBDenYyNjhyYW1NMXQ1TUlEeTJESXJ5UmtqRVZqMVBJUHVoX2hjYldRckRLMHA0cS1lX3luckp3S3lOeE5IVVcwdDM1QWdBVkNra280VDRB?oc=5",
+      "source": "여행 할인 뉴스 검색",
+      "publishedAt": "2026-12-14T23:23:19+00:00",
+      "category": "life"
+    },
+    {
+      "id": "cf725afd76b8b7a443d5",
+      "title": "전화 한 통이면 KTX 예매부터 복지혜택 안내까지…‘모두의 AI’ 시대 열린다 - 복지TV부울경방송",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MRVNTVkFhSlpjd0JDcS1wdFozS19DSFVxc01uSkhhd19mbGRkN0EwMExDSDZodjRIdVBBUUNiRktldTdMdWV5bW16STJ2Qk5nS3F4TVhaY2laMV9tX2h4dW9JaDk4U0dY?oc=5",
+      "source": "생활 혜택 뉴스 검색",
+      "publishedAt": "2026-12-14T23:20:52+00:00",
+      "category": "life"
+    },
+    {
+      "id": "569d1ba8d7b119138981",
+      "title": "11번가, 하나투어 여행상품 17일까지 특가…세부 49만원대 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FQzEwb3ZzVkhST0Q1NUs0Qm9zTHg2M3l1TTdqMHd3Qnpya251MFpxZEpPakc2M3hUOWlfU0Z4aWNTVmFhOF9GUXFwVnlGYWRLV1ZObzRfZVVwOTJO?oc=5",
+      "source": "여행 할인 뉴스 검색",
+      "publishedAt": "2026-12-14T23:14:00+00:00",
+      "category": "life"
+    },
+    {
+      "id": "019d38c2a9ab38b2759e",
+      "title": "부산 향토기업 뭉쳤다…제품 할인·기술지원 협력 - 더쎈뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lWkptM3BUN3JRcGx6alhsQVpZNGN2UEZjZXhENEZWcDRDUjlHeVZFaXBDV0FZSUxkZDNxTk1WZEhFbTRlS21UT0dpUm9vRlVnSG03Vm1nQVhzRVZNR1BrdVIwOGFTNDdo?oc=5",
+      "source": "생활 혜택 뉴스 검색",
+      "publishedAt": "2026-12-14T23:07:32+00:00",
       "category": "life"
     },
     {
@@ -300,10 +700,18 @@
     },
     {
       "id": "3cc5e64422b7b5bee50c",
-      "title": "전화·문자·메신저·TV로 AI 쓴다…'모두의 AI' 15일 첫 선 - 정책브리핑",
+      "title": "전화·문자·메신저·TV로 AI 쓴다…'모두의 AI' 15일 첫 선 - 대한민국 정책브리핑",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyRUpJaEFwQ3V1a0pFWmxQU0MyMzNPRVc5bTQ0djZsVUhPTVFWSmZySlZhLVdqMFV4bGJuVU5aa3plcVJBQV9FOFhoYWZhdkVpb2ktUmRSRDNpeWhGM3NmZE05anVES3RtdmFBMQ?oc=5",
       "source": "생활 혜택 뉴스 검색",
       "publishedAt": "2026-12-14T09:16:53+00:00",
+      "category": "life"
+    },
+    {
+      "id": "d44653b930c452d9a412",
+      "title": "신한카드, 연회비 100만원 ‘더에이스 엘리트’··· 여행·골프 고객 공략 - 그린포스트코리아",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lREg5QmxCVnBCaWZNZmg2ZUcyYXFWdXVpbEJHRlhaUzJrWl9QV3pyWXZJNlNCNVJpeHlkQ0FuWVF6VEd1dzkyd0FBYjNJSXVxcHN2NEh3UTdBNEFqVmNzY19kbzhlM19wUUtrbGtGRnFta1JmbVHSAXpBVV95cUxPZ1FaelVqNkFva0Y3eHhhbThpNjAtTXB5WjNPUDBvZmtjQjhLaC1UcXZMbVpjamlJamhTTE1KMEp5S2UtMVljazlzUlQxWmg4TG5uOU1hWWZBX2ZDTGVKQjRKTk9CRlpLTVByTzVvNEItRzFHdFFnc2p3QQ?oc=5",
+      "source": "여행 할인 뉴스 검색",
+      "publishedAt": "2026-12-14T09:13:03+00:00",
       "category": "life"
     },
     {
@@ -419,17 +827,17 @@
       "category": "food"
     },
     {
-      "id": "7a488e8ab7ced482d214",
+      "id": "87c9a8dce535842538aa",
       "title": "동원F&B ‘뷰틱’, 액상형 이너뷰티 ‘페이스 브이 이지 샷’ 선봬 - 열린뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlMjNjaVFJc1pHVTJ2WHlSaU5VN0d4Ml9PcHFOdVI0WWMxekN0Zy1JXzdDaDhZaFlqcVVjNHMzUTk0alctMzNjQmVpTXpuWDFXZTZBbW43dlYxVUhFOWQ3REVZRlJuUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82SjV5VFpHcFI1anRBZWxWZllFUlJzdzA5MWhtUTcyRWtEcF9zaUtiTXRjcVJ2TGxrN0tDaGRKVjlWMXNZT1hpeVNiWmJhYWlkRnJjcmRrVzFNd1FRTlJNZF8wZUI?oc=5",
       "source": "뷰티 신제품 뉴스 검색",
       "publishedAt": "2026-12-14T08:22:11+00:00",
       "category": "beauty"
     },
     {
-      "id": "87c9a8dce535842538aa",
+      "id": "7a488e8ab7ced482d214",
       "title": "동원F&B ‘뷰틱’, 액상형 이너뷰티 ‘페이스 브이 이지 샷’ 선봬 - 열린뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82SjV5VFpHcFI1anRBZWxWZllFUlJzdzA5MWhtUTcyRWtEcF9zaUtiTXRjcVJ2TGxrN0tDaGRKVjlWMXNZT1hpeVNiWmJhYWlkRnJjcmRrVzFNd1FRTlJNZF8wZUI?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlMjNjaVFJc1pHVTJ2WHlSaU5VN0d4Ml9PcHFOdVI0WWMxekN0Zy1JXzdDaDhZaFlqcVVjNHMzUTk0alctMzNjQmVpTXpuWDFXZTZBbW43dlYxVUhFOWQ3REVZRlJuUQ?oc=5",
       "source": "뷰티 신제품 뉴스 검색",
       "publishedAt": "2026-12-14T08:22:11+00:00",
       "category": "beauty"
@@ -515,17 +923,17 @@
       "category": "food"
     },
     {
-      "id": "e19b1aa43323cc18f72f",
+      "id": "006b903d287f88d754e1",
       "title": "“무신사로 갈아타영”...무신사·올리브영, K-뷰티 2강 싸움 고객 유치 경쟁까지 - 녹색경제신문",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nd05Bb1VxQ2JnTlJUZXdlNXpfMXV6TkwzMTlsRVhySmxyV3R1ajIxcVUzNUp6ZlpoWVlsWXJZQXI0UnhNdHNUYzE4bGl3WE1qY2ppbTVObUR3Rk4zeFlfdEwxZUN5OWs?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85cmFZcmJOYmc2eS0ySkZmOTNNVTFtc05PS2RoRzNPdy1nMnJ6a09wUE9rOThjd1pVQ0FtbGJTbHRzb1pRZHR6dDlwWG85d2VISF9aYmxPcDJ1TkZZQkI2ZlZxTGNSLTZG?oc=5",
       "source": "올리브영 뉴스 검색",
       "publishedAt": "2026-12-14T07:42:36+00:00",
       "category": "beauty"
     },
     {
-      "id": "006b903d287f88d754e1",
+      "id": "e19b1aa43323cc18f72f",
       "title": "“무신사로 갈아타영”...무신사·올리브영, K-뷰티 2강 싸움 고객 유치 경쟁까지 - 녹색경제신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85cmFZcmJOYmc2eS0ySkZmOTNNVTFtc05PS2RoRzNPdy1nMnJ6a09wUE9rOThjd1pVQ0FtbGJTbHRzb1pRZHR6dDlwWG85d2VISF9aYmxPcDJ1TkZZQkI2ZlZxTGNSLTZG?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nd05Bb1VxQ2JnTlJUZXdlNXpfMXV6TkwzMTlsRVhySmxyV3R1ajIxcVUzNUp6ZlpoWVlsWXJZQXI0UnhNdHNUYzE4bGl3WE1qY2ppbTVObUR3Rk4zeFlfdEwxZUN5OWs?oc=5",
       "source": "올리브영 뉴스 검색",
       "publishedAt": "2026-12-14T07:42:36+00:00",
       "category": "beauty"
@@ -611,6 +1019,14 @@
       "category": "life"
     },
     {
+      "id": "dc66e6112a320cc85182",
+      "title": "오프라인 뷰티 시장 놓고 정면충돌…무신사·올리브영 갈등 격화 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52aDNSemp2di1uczdyZjR5Ty1zenR1THNuRFJicUJadGFOVlRyQm5OMTR2bURaejJBZThHWEkzcFliaVpQeE9abHQzeFhaR3drTmtqa0hvbkNfbEHSAWBBVV95cUxNNUFVTFFkRDJ3dWJNSXFfSERJejIzSTNlWHZ4QVhYaXNnQnZxd0d1b1laSlFfX3ZxUFBVM2hxQWpVUnZhWEJGVUlBeEtzTW5icm1uU0c4NHo0QnBqTmVxNjE?oc=5",
+      "source": "올리브영 뉴스 검색",
+      "publishedAt": "2026-12-14T07:02:01+00:00",
+      "category": "beauty"
+    },
+    {
       "id": "fe76c1734b3347a4b85f",
       "title": "오프라인 뷰티 시장 놓고 정면충돌…무신사·올리브영 갈등 격화 - 매일경제 마켓",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wcEtBTUMwMHJOVjB4OVg4Vlc3RmRteldXYnNUR0MyYmtkUUxJUF9tTVprYmo2QUFydGRLT01BeUZ3cnhWcS1jbjJhbzM3Rkkzc3c?oc=5",
@@ -664,6 +1080,14 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IWGx2MTdrLWMtOEJfejhQY3dQSzhQZ1M5MDhSUHh6UHk2NnJoWjhhQ2EtUE10Q2VNLWNoWWJLWG1NUUx1QTdlZW4wMDZzNXpoaXlMUTl3TGhlVERoRmc?oc=5",
       "source": "생활 혜택 뉴스 검색",
       "publishedAt": "2026-12-14T06:40:00+00:00",
+      "category": "life"
+    },
+    {
+      "id": "5fb6fa1715cc04b3e843",
+      "title": "섬에어로 떠나는 연말연시 경남 여행… - 경인뷰",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vTW0wSE9mNlpPcWtjZWFzUnNOUllyZTZDOTBzb04xWTlxU2RHZS1yLVZ0SzU4d3RGSndRQm03cEUwdFhNOUVVa0UzR3o0RWhaUjFQRVpmZnZWcm9NTUdCeTJ3?oc=5",
+      "source": "여행 할인 뉴스 검색",
+      "publishedAt": "2026-12-14T06:38:26+00:00",
       "category": "life"
     },
     {
@@ -755,6 +1179,14 @@
       "category": "life"
     },
     {
+      "id": "2a016ae45452d97ef612",
+      "title": "무신사 뷰티, 연말 할인전···\"올리브영 고객 잡는다\" - 현대경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10X0xIbkZMS0FTMFVfNDlzaGJzTG9FcjhSaU45SmlzT1lRVHI3MjExTExYX1g1Rm9wM0wyWDB3dGdac1FzSWJGNHpFWHFfV1lZNWQ0aVFCNzZfYmJfek9LZ3o4LVl1ZEs5?oc=5",
+      "source": "올리브영 뉴스 검색",
+      "publishedAt": "2026-12-14T05:56:41+00:00",
+      "category": "beauty"
+    },
+    {
       "id": "2b606d0da24ed5fcda72",
       "title": "동원F&B 뷰틱, 김무비와 이너뷰티 신제품 개발…온라인 판매 확대 - 뉴스락",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hUGMydktmZnFiWUp2bng3VHBHMDJyRFlLWEtSdFhVNEl2ZFlPSGpmSzNYb1otUUlVVDdmTGlmZHRQbGY5cVFoeUJIUWw4aGwtSm1WV1JFdV9LY3JKdXlXOVJRR3BwZS1tQ1hHNQ?oc=5",
@@ -784,6 +1216,14 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VQUJoX2Z6TVZWbTJoWWhzdC0zVHRsaExmR2gyMm9ER29DQlpsWVZkYmRLVlNlc2h3WU1TOWFJUXZaa1hfQkFDNlpFVHVORjRDZWJXTWlLWXNtLVlYTXpBYnNNaEx1c21VMjdoYQ?oc=5",
       "source": "생활 혜택 뉴스 검색",
       "publishedAt": "2026-12-14T05:32:57+00:00",
+      "category": "life"
+    },
+    {
+      "id": "dff5412297291db55dab",
+      "title": "창원시, 주력산업 근로자 고용안정·정착 지원…4천346명 혜택 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hZ1JSd0RpMktGWEF0RkpCanNxeldrZUdNcUpqbWJEMVg1Q3gzZkxXVEVBU2pVN3ZmaE9XSWZFV2FjUnJaVTdWSFJKYzZBZkdNN1hEcjVhX0Q0Y284dW85d9IBYEFVX3lxTE9hZ1JSd0RpMktGWEF0RkpCanNxeldrZUdNcUpqbWJEMVg1Q3gzZkxXVEVBU2pVN3ZmaE9XSWZFV2FjUnJaVTdWSFJKYzZBZkdNN1hEcjVhX0Q0Y284dW85dw?oc=5",
+      "source": "생활 혜택 뉴스 검색",
+      "publishedAt": "2026-12-14T05:27:24+00:00",
       "category": "life"
     },
     {
@@ -833,6 +1273,14 @@
       "source": "올리브영 뉴스 검색",
       "publishedAt": "2026-12-14T05:20:00+00:00",
       "category": "beauty"
+    },
+    {
+      "id": "2458c62fa1c7bf2e3579",
+      "title": "[단독] 유튜브 열풍 탄 이삭토스트, 브런치 브랜드 ‘릭더스푼’ 론칭 - 비즈한국",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRckExbHJVbngyRUM4UDlBSFZIbmpRSm5CNFRMYXQwcm16TUJYMXUzbGJyLVVIVUVrc1NTUWpOa3o5N1Ffa21iai1XZUhIdXplMXB1c2twSXZOVXZrVG94algtRWt3S1JyN2J6ZFZIb3FSal9jVXhNOE1qb0c?oc=5",
+      "source": "카페 신제품 뉴스 검색",
+      "publishedAt": "2026-12-14T05:19:13+00:00",
+      "category": "food"
     },
     {
       "id": "7c95a19799a4f00c4c3d",
@@ -923,25 +1371,9 @@
       "category": "life"
     },
     {
-      "id": "90a65ac7fee750901006",
-      "title": "TV 보다가 AI에 묻고 전화로 답 듣는다…KT '이음큐브' 15일 출시 - 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4td2JfVnhDTTZ5VjdTNGRLNkI3UVUwQnlfQmFzMEJLWGF0dWUzQXF2UU5OWDRWYllibllvRjEzTG5UWEhYUGREaXBoMDZqRVB1Mzh4UlJSYkJvRFBObzZuedIBeEFVX3lxTE5IZU5uT1Z3QVVFQzlHRERMNEJtYVZwc1M2dXgwZUNnS3M0VHRobTBGSHE0eU04SVZTRVVSczM0UGdrbVVrOVJTMldGY3E1cUdUdkllRXZ1OE9GbHVWZnBQQWZmcWdPQUpiZkRhTl9mYmdLN2U3bnFrcA?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-14T05:00:00+00:00",
-      "category": "life"
-    },
-    {
       "id": "12957e0feb930549feaa",
       "title": "KT·SKT·카카오, ‘모두의 AI’ 스타트…생활 속 AI 서비스 나선다 - 데이터뉴스",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0eXctYzdEdnJCemVsMEg2RGlkeHN2SzZPMjhWQ0tSM0VKMXZNcGtLN2loekoxbmp5b0xQMTNzQV96REg2b2NvUzR1WnhqdEV1Nm9FNXgxZWdrTi1OMFRz?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-14T05:00:00+00:00",
-      "category": "life"
-    },
-    {
-      "id": "785a45d091f14caf774e",
-      "title": "카카오, 카톡서 정부 혜택 찾고 KTX 예매…생활 AI ‘톡톡박사’ 공개 - 마이데일리",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vM21LT1J3V01YeXJiS01TSV9UenE4dGthY0N5ZW9EZlpvNEFTMlVJVURFSUFYdGRody1jRzhRTV9meGNha2tSeFl1aFJYVW9qTjQ5X003SW1mMTFmWlhhSg?oc=5",
       "source": "생활 혜택 뉴스 검색",
       "publishedAt": "2026-12-14T05:00:00+00:00",
       "category": "life"
@@ -963,9 +1395,17 @@
       "category": "life"
     },
     {
-      "id": "e33bbf3d2d5c86de3589",
-      "title": "청약 자격 묻고 KTX 예매까지…KT, 생활밀착형 AI ‘이음큐브’ 공개 - 데일리안",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSlBPQWNzSEs1czdmV0Y1SzYxWW1jNG44UWtHdGxLS1VmLWRwRDdZMHJDM0RJSXBYXzZrQmhhRHlxYi0wNmMyRTFuM1gwcno4THE0N1FsenlBeGpBSElObG9jTmNUSVZVSFY0eXRoUlRRb08yMzBJTjU0VzBiREIzTWtSTTBDd3lGMzhDY1M5LXNNbDFwUXE5eFA4dE9haks1dXI0TGN3R0hZR0s4UnN0dlMzU0VYdjF2V2FfN1FhS1JuNUxsMkI3UERma1FNdGxScUU0NC03TzdYSElWSS05YVdn?oc=5",
+      "id": "90a65ac7fee750901006",
+      "title": "TV 보다가 AI에 묻고 전화로 답 듣는다…KT '이음큐브' 15일 출시 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4td2JfVnhDTTZ5VjdTNGRLNkI3UVUwQnlfQmFzMEJLWGF0dWUzQXF2UU5OWDRWYllibllvRjEzTG5UWEhYUGREaXBoMDZqRVB1Mzh4UlJSYkJvRFBObzZuedIBeEFVX3lxTE5IZU5uT1Z3QVVFQzlHRERMNEJtYVZwc1M2dXgwZUNnS3M0VHRobTBGSHE0eU04SVZTRVVSczM0UGdrbVVrOVJTMldGY3E1cUdUdkllRXZ1OE9GbHVWZnBQQWZmcWdPQUpiZkRhTl9mYmdLN2U3bnFrcA?oc=5",
+      "source": "생활 혜택 뉴스 검색",
+      "publishedAt": "2026-12-14T05:00:00+00:00",
+      "category": "life"
+    },
+    {
+      "id": "785a45d091f14caf774e",
+      "title": "카카오, 카톡서 정부 혜택 찾고 KTX 예매…생활 AI ‘톡톡박사’ 공개 - 마이데일리",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vM21LT1J3V01YeXJiS01TSV9UenE4dGthY0N5ZW9EZlpvNEFTMlVJVURFSUFYdGRody1jRzhRTV9meGNha2tSeFl1aFJYVW9qTjQ5X003SW1mMTFmWlhhSg?oc=5",
       "source": "생활 혜택 뉴스 검색",
       "publishedAt": "2026-12-14T05:00:00+00:00",
       "category": "life"
@@ -979,6 +1419,14 @@
       "category": "life"
     },
     {
+      "id": "0391cf3b46a7e554e940",
+      "title": "카카오 컨소시엄, 생활밀착형 AI '톡톡박사' 출시…카카오톡서 공공·민간 서비스 연결 - 이코노미사이언스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rb2NLV0pERUVrSFEtZG5scjlDS2tJRndpU0R0NUFOSFhpUEhFTUtFek1SdE8xVDhULVppZUljdXN5aDlSUG9BR3dyVC1pMmw0NWJlVHdqYmlXc0RKVWt6cVBNQl9lQ09kWnNUcTJvYw?oc=5",
+      "source": "생활 혜택 뉴스 검색",
+      "publishedAt": "2026-12-14T05:00:00+00:00",
+      "category": "life"
+    },
+    {
       "id": "7339c43326aa2dad0dab",
       "title": "카카오 컨소시엄, 생활 밀착형 AI 서비스 '톡톡박사' 출시 - 스포츠한국",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Vam41UUs4RzFPMlhpdV9ncmR0cDdsZzB3dFc2ZkttejdiRTU4MWI1RXlsblJueTg3SmVYX0JNV05WTU8zV0REaHZQSkpEakVORHIxRkhDbnRkR3Q4NHg5TWhaU1JRNm94NENoNFE4bV_SAXRBVV95cUxPVUZzUmc4amRRVlcyT2ZySlM2THRraVA5X2ZGR1Z2WHNRWVg5c2cwVVNxWEIxTEk1NmRfNjhiSFJmdXZLV3dDX3dvOXk3Z1k4NFlSc2kyLXpMOXhJUU5SdzVIWlBmUlhValNVRk1RamRQUXJZUQ?oc=5",
@@ -987,17 +1435,17 @@
       "category": "life"
     },
     {
-      "id": "4710173e5ffc62accb6e",
-      "title": "KT 컨소시엄, TV∙전화로도 AI 쓴다…'이음큐브' 15일 정식 출시 - 한국면세뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4amE5Y0FBbWU4QjdVRzJWbE12dWhBREVkRC1mQWpoaEJTbTdmaGVYWnpVVW9XQ2dfeEdlQVM5NGlpWXE4SEl5MFpHSVdQRnVyemhhVmRpZEp2clVkYzU1Z1R5QTNXbnd4bUE?oc=5",
+      "id": "e33bbf3d2d5c86de3589",
+      "title": "청약 자격 묻고 KTX 예매까지…KT, 생활밀착형 AI ‘이음큐브’ 공개 - 데일리안",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSlBPQWNzSEs1czdmV0Y1SzYxWW1jNG44UWtHdGxLS1VmLWRwRDdZMHJDM0RJSXBYXzZrQmhhRHlxYi0wNmMyRTFuM1gwcno4THE0N1FsenlBeGpBSElObG9jTmNUSVZVSFY0eXRoUlRRb08yMzBJTjU0VzBiREIzTWtSTTBDd3lGMzhDY1M5LXNNbDFwUXE5eFA4dE9haks1dXI0TGN3R0hZR0s4UnN0dlMzU0VYdjF2V2FfN1FhS1JuNUxsMkI3UERma1FNdGxScUU0NC03TzdYSElWSS05YVdn?oc=5",
       "source": "생활 혜택 뉴스 검색",
       "publishedAt": "2026-12-14T05:00:00+00:00",
       "category": "life"
     },
     {
-      "id": "0391cf3b46a7e554e940",
-      "title": "카카오 컨소시엄, 생활밀착형 AI '톡톡박사' 출시…카카오톡서 공공·민간 서비스 연결 - 이코노미사이언스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rb2NLV0pERUVrSFEtZG5scjlDS2tJRndpU0R0NUFOSFhpUEhFTUtFek1SdE8xVDhULVppZUljdXN5aDlSUG9BR3dyVC1pMmw0NWJlVHdqYmlXc0RKVWt6cVBNQl9lQ09kWnNUcTJvYw?oc=5",
+      "id": "4710173e5ffc62accb6e",
+      "title": "KT 컨소시엄, TV∙전화로도 AI 쓴다…'이음큐브' 15일 정식 출시 - 한국면세뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4amE5Y0FBbWU4QjdVRzJWbE12dWhBREVkRC1mQWpoaEJTbTdmaGVYWnpVVW9XQ2dfeEdlQVM5NGlpWXE4SEl5MFpHSVdQRnVyemhhVmRpZEp2clVkYzU1Z1R5QTNXbnd4bUE?oc=5",
       "source": "생활 혜택 뉴스 검색",
       "publishedAt": "2026-12-14T05:00:00+00:00",
       "category": "life"
@@ -1563,6 +2011,14 @@
       "category": "life"
     },
     {
+      "id": "95febfbcfa485580e6dc",
+      "title": "경남 사천·남해안, 섬에어 최대 50% 할인+5000포인트 혜택 - 스페셜타임스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE80SGZUSE91UkE2WXFhb05wcVRLRE5zLXFmb0N1ZThSc0RqN29aUUhRaVcxRUtSemVrUC1HMkJadllUcW5KQ29LbWs0XzRSa1VKQ0pXTVR2TjNQVE15dGlyTTJRX0dPVXh0UnFrTHlwMkJTQQ?oc=5",
+      "source": "여행 할인 뉴스 검색",
+      "publishedAt": "2026-12-14T00:03:49+00:00",
+      "category": "life"
+    },
+    {
       "id": "385052951aa974cf5588",
       "title": "동원F&B, 김무비와 공동개발한 이너뷰티 신제품 출시…최대 49% 할인 - 일요주간",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nUmFwQ2ZxakFuM0NtNXRyb190ZUFOQTMzaUdrRUVFMW9LR2RwWVRJX0lVd05ncVRSRlBSYmxrOHNyWGs5U0YxbDU3RFlXUDZmWW5ON3hsUzFYN3VKSTlhT0w2UVlBNW9YeUgzUmxXX3h3Z9IBckFVX3lxTE5nUmFwQ2ZxakFuM0NtNXRyb190ZUFOQTMzaUdrRUVFMW9LR2RwWVRJX0lVd05ncVRSRlBSYmxrOHNyWGs5U0YxbDU3RFlXUDZmWW5ON3hsUzFYN3VKSTlhT0w2UVlBNW9YeUgzUmxXX3h3Zw?oc=5",
@@ -1601,6 +2057,14 @@
       "source": "뷰티 신제품 뉴스 검색",
       "publishedAt": "2026-12-13T23:49:26+00:00",
       "category": "beauty"
+    },
+    {
+      "id": "5ca50b852e9ae6d9a17b",
+      "title": "섬에어로 떠나는 연말연시 경남 여행… 항공권 할인·포인트 증정 - AI경기방송",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QVEtxT1UxWE8xQVV3VXhNdFo3NU9EQVV4aXFRRDZLcEc4amhmdEQxZjNaYVpCM0tzYzdmeEZIdDRmWF9ZRGNSSnFwVXZaYm02ZUE?oc=5",
+      "source": "여행 할인 뉴스 검색",
+      "publishedAt": "2026-12-13T23:48:00+00:00",
+      "category": "life"
     },
     {
       "id": "cd107fe7bc9e007fe81a",
@@ -1843,17 +2307,17 @@
       "category": "food"
     },
     {
-      "id": "f1b2f2dff734d91d10ff",
+      "id": "356471b58145704f6138",
       "title": "'편디족' 공략... 머랭롤 내놓은 CU, 세븐일레븐 日 디저트 할인 - 한국일보",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOQ2ZCU1NkM3drS19kcnFmQXExSFpMLThSS1dfS2NJYkQySU9FQzNpTnRzcUV1cTdGeFpFNFlsSzlpX3VjV2lETndjZk9vSkstTjNOS0hJVG9NdWxac3NzVUpQdTB4UGVoMUNPQXB30gFzQVVfeXFMT0RJaXF2X0tqaG81QlFfU1VncFNVeE1LblRHOHN5dVdQWmt4RUwxRDlua0JWTjVTVWtPWGdQUS1USm9sT09hYk1fTjFXVzRvOU1udWRXQVpEVEptVnJxMnVpRkRiUUl5RXI3bFBTSU1qNlQ2SQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ESWlxdl9LamhvNUJRX1NVZ3BTVXhNS25URzhzeXVXUFpreEVMMUQ5bmtCVk41U1VrT1hnUFEtVEpvbE9PYWJNX04xV1c0bzlNbnVkV0FaRFRKbVZycTJ1aUZEYlFJeUVyN2xQU0lNajZUNknSAXNBVV95cUxPRElpcXZfS2pobzVCUV9TVWdwU1V4TUtuVEc4c3l1V1Baa3hFTDFEOW5rQlZONVNVa09YZ1BRLVRKb2xPT2FiTV9OMVdXNG85TW51ZFdBWkRUSm1WcnEydWlGRGJRSXlFcjdsUFNJTWo2VDZJ?oc=5",
       "source": "디저트 출시 뉴스 검색",
       "publishedAt": "2026-12-13T08:47:00+00:00",
       "category": "food"
     },
     {
-      "id": "356471b58145704f6138",
+      "id": "f1b2f2dff734d91d10ff",
       "title": "'편디족' 공략... 머랭롤 내놓은 CU, 세븐일레븐 日 디저트 할인 - 한국일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ESWlxdl9LamhvNUJRX1NVZ3BTVXhNS25URzhzeXVXUFpreEVMMUQ5bmtCVk41U1VrT1hnUFEtVEpvbE9PYWJNX04xV1c0bzlNbnVkV0FaRFRKbVZycTJ1aUZEYlFJeUVyN2xQU0lNajZUNknSAXNBVV95cUxPRElpcXZfS2pobzVCUV9TVWdwU1V4TUtuVEc4c3l1V1Baa3hFTDFEOW5rQlZONVNVa09YZ1BRLVRKb2xPT2FiTV9OMVdXNG85TW51ZFdBWkRUSm1WcnEydWlGRGJRSXlFcjdsUFNJTWo2VDZJ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOQ2ZCU1NkM3drS19kcnFmQXExSFpMLThSS1dfS2NJYkQySU9FQzNpTnRzcUV1cTdGeFpFNFlsSzlpX3VjV2lETndjZk9vSkstTjNOS0hJVG9NdWxac3NzVUpQdTB4UGVoMUNPQXB30gFzQVVfeXFMT0RJaXF2X0tqaG81QlFfU1VncFNVeE1LblRHOHN5dVdQWmt4RUwxRDlua0JWTjVTVWtPWGdQUS1USm9sT09hYk1fTjFXVzRvOU1udWRXQVpEVEptVnJxMnVpRkRiUUl5RXI3bFBTSU1qNlQ2SQ?oc=5",
       "source": "디저트 출시 뉴스 검색",
       "publishedAt": "2026-12-13T08:47:00+00:00",
       "category": "food"
@@ -1872,6 +2336,14 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYOHZMcHZqbjRkcV9ObEZLT3dVZnFuMnh5N0cwU2FEcURjMGtpay1GRXlJTFNTMTl5dDJ4ZUxKM2x5RHdMSFNSSXBIWmlQMUNJSzE0SUQ5WEpkbkZDR0ZkRjNoVEZhcGkzNW54VnBWSlA?oc=5",
       "source": "디저트 출시 뉴스 검색",
       "publishedAt": "2026-12-13T07:10:00+00:00",
+      "category": "food"
+    },
+    {
+      "id": "aa7b6d0b41dae321c3b6",
+      "title": "편의점들 연말 홈파티 식탁 전쟁…디저트 자리 두고도 경쟁 치열 - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WNmhCdnhubUFOZjc4RXgzOUwzampJS3dUTEpJUXEydHVnY1EzSGI3bDVNTnk5bEFtZEFDdlJEYmFFaHNaMGtVUzkwWFBIQ2kwNjVIRGdmR1czdw?oc=5",
+      "source": "디저트 출시 뉴스 검색",
+      "publishedAt": "2026-12-13T07:04:23+00:00",
       "category": "food"
     },
     {
@@ -2251,6 +2723,14 @@
       "category": "beauty"
     },
     {
+      "id": "c78748678eb6ef2a64c7",
+      "title": "대구공업대 호텔외식조리계열, \\'2026년 캡스톤 졸업작품 전시회\\' - 세명일보",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByTVVic21jMklsTXBvRXdMRFVabjZVcDlFVWJQLU10YTJGOHNEOUVmdjNDekVESnlYUHE2Q1hlVjU5TlJUdlpHanFQWFFRMGVZemJNMg?oc=5",
+      "source": "카페 신제품 뉴스 검색",
+      "publishedAt": "2026-12-12T10:30:00+00:00",
+      "category": "food"
+    },
+    {
       "id": "089d8d62042d0974bc32",
       "title": "[주말판] 겨울 비엔나를 거니는 완벽한 동선",
       "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72995",
@@ -2321,486 +2801,6 @@
       "source": "생활 혜택 뉴스 검색",
       "publishedAt": "2026-12-12T06:34:27+00:00",
       "category": "life"
-    },
-    {
-      "id": "b89a678fdb2af7d39226",
-      "title": "“아픈 아이도, 농촌 어르신도 정읍에서”…이학수표 생활행정, 다산목민대상 첫 수상 - 전북도민일보",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSWEFiMGltUXc5eTI4bVQ4N0NERDV6Q0dDUnZiWVhJb1pkXzg3RVdvVzhjenQ5bXJqYUJtb05MMVcxQV9Hc19OM1lZSDBXRWsxZTcwOHp5Wkl1Z2xoOWRFOFM5WnhqbjR4ZF80?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-12T05:28:00+00:00",
-      "category": "life"
-    },
-    {
-      "id": "5bc38a60a736fd6837c0",
-      "title": "“아픈 아이도, 농촌 어르신도 정읍에서”…이학수표 생활행정, 다산목민대상 첫 수상 - 전북도민일보",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUtzS0U1b25laWtRMFRYbUU3ZU5HUkNoeUpSSGZNQWRNRS1NX1NPc3dFaEtidjNCSEtxN1NMT05zV0NNNkZoRUpZNGI3Tnk5bWYtaE8xYzRFUmVIaEI0Zko5Q1VsSWNpa2ZPYmgwNVkzYkJCZDBONEtYU1BSOWQ3Rjh1V0ppRVU?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-12T05:28:00+00:00",
-      "category": "life"
-    },
-    {
-      "id": "ff5d8060b044efc2f2f9",
-      "title": "딜리셔스 보호예수 해제와 식문화 트렌드로 본 다각도 분석 - 블로그차트",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFQlc1VmFKOWtGOVhkY3VUa0l2VjYxWlJoNkx1T3dTbFUyX2MyUGotZHN0MmV2UGNsTGVXRnNqZnBzY1ZpYUtXTFJXcngxeV9yS2xMQUZxSk9RNEtIVVlURHQxc05HUlJDRlhiTi1qUkxpUTJocDFuZFVR?oc=5",
-      "source": "패션 신상 뉴스 검색",
-      "publishedAt": "2026-12-12T04:16:39+00:00",
-      "category": "beauty"
-    },
-    {
-      "id": "bd4b65455067995e14ed",
-      "title": "트리니티항공, 내년 국제선 항공권 최대 14% 할인…20일까지 - 경북매일",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Eb0dZUFc1c3dqT0J3eEE1R1hoU1M2V0F2VFJBc2lMTkQ3TUpSV2c5aG5adVdzVFJzemJDN2lZVXlDYUxnYkVud3c2TEpYckZ5Z3VkMGNOOUtRQQ?oc=5",
-      "source": "여행 할인 뉴스 검색",
-      "publishedAt": "2026-12-12T03:18:00+00:00",
-      "category": "life"
-    },
-    {
-      "id": "d83010f8324af7fe554c",
-      "title": "무신사는 왜 ‘올리브영 글씨체’까지 꺼냈나…15만원 사은품 내걸고 고객 뺏기 총공세 - 헤럴드경제",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXX2ROQTY1RHlMOXdQMThGblVIZ2J6S3lmUWJfNkZpZThnOEZCRG05WUEycDFLamZJWnR4UjhfbVZTdWc3VjJfUnhyT0RvU2UxRlFralNCUQ?oc=5",
-      "source": "올리브영 뉴스 검색",
-      "publishedAt": "2026-12-12T02:52:00+00:00",
-      "category": "beauty"
-    },
-    {
-      "id": "23b2e86eea8678a090b3",
-      "title": "“더 세밀하게, 더 전문적으로”... 화장품, 기능 경계 허문다 [최기자의 화장품 털기] - 시장경제신문",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzNkcyTXdzTl9XT0xtNzRfR3REU3hON1lFTENtTlg5VXZ3TXVveVM5MndpaFlGUHdEb0hndFJidV9KbENZZ1ZxLTZDZWZJSnZkclhvZVhzVl9kT1VmSUR6aVk3SHVxUXRucXNDSWpzcGY?oc=5",
-      "source": "뷰티 신제품 뉴스 검색",
-      "publishedAt": "2026-12-12T02:41:51+00:00",
-      "category": "beauty"
-    },
-    {
-      "id": "04424830672fea1807dc",
-      "title": "KB금융, 소비자 생협 최대 3곳에 AX 전환 지원 - 데일리팝",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PYmJycTloNzhnNDh3LXNFWk1wM0U4S3A0aWt5N3FUQkxEaENHbU9yMHRsTHotbjZicEtuWVh2VWdpMUxDaE55aUlBcVNaeDJxNXZBcGw2ZVpTUmhhcXVBOUV3MDNLS3Vm?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-12T01:46:00+00:00",
-      "category": "life"
-    },
-    {
-      "id": "6eafcfe92ec1f8ddbfbf",
-      "title": "무신사 ‘갈아타영’ 행사 개시…올리브영 “추가 대응 없어” - 세계일보",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51a0JOSnlhTE1pdHg0TV9UdEJnMGNYN1hob1oxWlQ4NFZMeUM4ejMzcElGYTY4R3ozV19HN1hfc2szcHh4ZWtsc3FaQ1BFZG1GbWFSalFBWHjSAVRBVV95cUxOVGF4c1YtYl9FMjFtREc3ZzZpNG1XV19CNU4wQnQ3NTVTRWNhMUx4dTk2d0dCRnBsSEt1amVXYWpTV2p2MWR2RDcxSVA0SWdpWi1vLWY?oc=5",
-      "source": "올리브영 뉴스 검색",
-      "publishedAt": "2026-12-12T01:00:00+00:00",
-      "category": "beauty"
-    },
-    {
-      "id": "0ee5547bb59a9ccde6da",
-      "title": "여수엔 쿠폰 11장→12장…12월 식당 할인은 15% 아닌 20% - 여행픽",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tT25XVnQ2V3h1SjJEOEZoNHVBanpWU0R5aXZjWTVhd1BvLTJOYzIyUkdLWDlhWUtRLXNyc2swbUpBNURBTzdaNm91T1hJcGlnMzlZdEhybHpRUC1nNWx3Ni1EV3NpRVFsT2FudA?oc=5",
-      "source": "여행 할인 뉴스 검색",
-      "publishedAt": "2026-12-12T01:00:00+00:00",
-      "category": "life"
-    },
-    {
-      "id": "bc98cbad32703e028708",
-      "title": "무신사 ‘갈아타영’ 행사 개시…올리브영 “추가 대응 없어” - 세계일보",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51a0JOSnlhTE1pdHg0TV9UdEJnMGNYN1hob1oxWlQ4NFZMeUM4ejMzcElGYTY4R3ozV19HN1hfc2szcHh4ZWtsc3FaQ1BFZG1GbWFSalFBWHg?oc=5",
-      "source": "올리브영 뉴스 검색",
-      "publishedAt": "2026-12-12T01:00:00+00:00",
-      "category": "beauty"
-    },
-    {
-      "id": "85733ca441967d9a8a79",
-      "title": "무신사 ‘갈아타영’ 행사 개시…올리브영 “추가 대응 없어” - 세계일보",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBSXZYcTRNZVp6c0NVUW84ZFYwU3E4M29wUXQwUy1BdTZLR0dTSzF1ZHdQZU9ZR2pFS2FZekdTenlDOEF0aEJTaVdHUktRWUdpMTdjNzBn0gFUQVVfeXFMTlRheHNWLWJfRTIxbURHN2c2aTRtV1dfQjVOMEJ0NzU1U0VjYTFMeHU5NndHQkZwbEhLdWplV2FqU1dqdjFkdkQ3MUlQNElnaVotby1m?oc=5",
-      "source": "올리브영 뉴스 검색",
-      "publishedAt": "2026-12-12T01:00:00+00:00",
-      "category": "beauty"
-    },
-    {
-      "id": "85f6025e2025eb9c487d",
-      "title": "[패트롤]경북도-안동농협-한국수목원정원관리원 - 에너지경제신문",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzUDJTclVuZnR1dHBkUldTUEZTUVZqeE9MUDBqbnJSNjQ3cGdVdTAwSnJ4WlI1SlZueC1ka21ZRFBxZ3BxMkFNTWFwUkRZaDdTZGV2dVNqcTFYY0U?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-12T00:24:45+00:00",
-      "category": "life"
-    },
-    {
-      "id": "7e14aa3fc3831e87e51d",
-      "title": "보온성은 기본, 스타일 챙기는 겨울 패션 신상[패션·뷰티 HOT신상] - 파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0NWYzWGVBekxGa1BqZ2lvUDlNYmJFVDN3YWQ2WkhXOGFXeVpMdWx4czJqck1MdVE3WjBCM3ItenhKY2hLRzJfZGNPMkNSRzc5eXZlT1h4ZVQxQQ?oc=5",
-      "source": "패션 신상 뉴스 검색",
-      "publishedAt": "2026-12-12T00:01:25+00:00",
-      "category": "beauty"
-    },
-    {
-      "id": "50f9d25e3a2f37b5c11e",
-      "title": "보온성은 기본, 스타일 챙기는 겨울 패션 신상[패션·뷰티 HOT신상] - 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SYUNib092YWFuSk5nSnlfbDRLTDJJWHZURmJVNU5Wd3Z0Unpna09OUndOV2dyUE5peUoxdUdQUjFoTGpxV1UyZU5QM2dzZDJ4S3pJWVE5ZkxOcnhwdnp6ONIBeEFVX3lxTE9YLVN3OWRYazRXcFFhYmU1NURIUEt3NW4tNlRBZExQNHZURXVqX3lLeGVxMURwcmV6Qk9GNWpDc2pFM3dMeWV2eVl4YVJObXRabjdaSDVDRkE2ZlRzamxoWEszRFByb0pHMHh3Y1ZLbGV3MzlQUXc4Sw?oc=5",
-      "source": "패션 신상 뉴스 검색",
-      "publishedAt": "2026-12-12T00:00:00+00:00",
-      "category": "beauty"
-    },
-    {
-      "id": "3f00d2d5023e82d29993",
-      "title": "편의점에 들어온 일본 여행 필수템…해외 디저트 직수입 경쟁 - 서울경제TV",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ESDlxN09kZmpWS1ZiR0FZbUwyQ3FkMWFtTlY0MUVqOFJINWJ4djc4UDlxM1hYbFBTYk4zaVdubk5vYU1NMGR2a0J1YUszZm9ITDQ2MGtvNXBBM0dBNW45TDBhZ0Y?oc=5",
-      "source": "디저트 출시 뉴스 검색",
-      "publishedAt": "2026-12-11T23:00:05+00:00",
-      "category": "food"
-    },
-    {
-      "id": "e3efeabbd961ca701809",
-      "title": "경북문화관광공사, 연말 경주 APEC공원·안동 골프장 50% 할인 - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GVERiVzBqWkQ5akFEbTR2aEo3TmNtcmFEbnR6TWJzRmEwdGl1dTVBZkJqaGpyNEhKbGhiWERFWmF6TVZLSjlMbExCaHQ3LXlPcTJPeUNrRHpuQmZndlY4?oc=5",
-      "source": "여행 할인 뉴스 검색",
-      "publishedAt": "2026-12-11T23:00:00+00:00",
-      "category": "life"
-    },
-    {
-      "id": "bb749a27ccab7ebd6f3a",
-      "title": "KG케미칼, 성평등가족부 주관 ‘2026년 가족친화기업 인증’ 획득 - 내외뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGX3VsaURUQlJpUVd2NC15MlpIcFdHYTMwMkx3aGdibnVOVk0zcWpRREwzUXJpU2lmaEUxTVJ0S082c09NUkFienlEbTVVRlNWT2JsUi1yTDB4Y21ydGJ4dFNXT3U1aUhmV1NIbU9iX1nSAXBBVV95cUxQRl91bGlEVEJSaVFXdjQteTJaSHBXR2EzMDJMd2hnYm51TlZNM3FqUURMM1FyaVNpZmhFMU1SdEtPNnNPTVJBYnp5RG01VUZTVk9ibFItckwweGNtcnRieHRTV091NWlIZldTSG1PYl9Z?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-11T22:50:40+00:00",
-      "category": "life"
-    },
-    {
-      "id": "f8016a6482bd7b2a1b33",
-      "title": "네이버 새벽배송 ‘자정 주문’ 추진…쿠팡과 배송비 차이는? - 창원특례신문",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55Ym45aGhhX0RpeWtwNjE1V0FOdjhTZUptVnBOd3FaOHR6Wm4weVBNQmpNTmswQXI2c2wtSFp4VDFUU1RwUUVEVERoZmo5MnpRWWhMQzdacG91cHdQSVdad0dQdTBqM2_SAWtBVV95cUxPWVF3YUNpLXZ1c29ObEpBR2FsUXRHWUpDODl5VTE3d0gzQkJTS29fT2dfQk1qUnVDMWpMNEl5a0VuNExrRm9XOU1XZWRRUlRTb3NlZXVVVUZwRXFrTzhKN05FOXZkZHJ5YVpHNA?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-11T22:32:54+00:00",
-      "category": "life"
-    },
-    {
-      "id": "869f7049a887393b64e5",
-      "title": "안동농협·전자랜드 손잡았다… 조합원 가전제품 특별할인 등 복지 혜택 확대 - 이뉴스투데이",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XZXVnVkp6RENVYU8tNHhjODhtTnNzMmxtaVoxWW9iejJJc25CeDlZQWFvUjhZNUdfb2Yxc2VWR2VXeExhZVdjWFUzR2RGcVFmNnJ2cWhJQ2oxRmd2RFFIajFLQUxBQzhJd2x2RU03Nlk?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-11T22:01:00+00:00",
-      "category": "life"
-    },
-    {
-      "id": "f5f033cecd4a34334805",
-      "title": "연말연시 최대 8% 할인! 인천공항에서 픽업하는 한국 유심 - 라디오코리아",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcnB6VGNOcFRYdkg4VEdTeEh5cGlaTjY2SG9xTy1qQkFwaTE2c29hV3RzS2pGZG1YQXdCdGJ4TUJRY3lsTjI3d284aWpJRG1RRWJwVkViTkdYZkRyY19XSDExMGU1RUgzN1hSSG1iZnZ6UVZ3RExpcFV6R2FZcFNMaEVfbWszMXFLTnc0?oc=5",
-      "source": "여행 할인 뉴스 검색",
-      "publishedAt": "2026-12-11T22:01:00+00:00",
-      "category": "life"
-    },
-    {
-      "id": "f7d67e2a12103d190ace",
-      "title": "아모레퍼시픽 에이피 뷰티·아이더 등 금주 신제품 출시 - 데일리바이트",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObEdKbGI5S3FTMWQ1TnptUXdLalJGRWQ2U1FxQWh6MU54OUJnclhEenVjWHBvVHZVZk5QQ1VwQ2gxd2tScUNKQzVELVJCcjJrTFZMU3ExSXNXSnlwTWl1OFNGQWE0bndCak5IbFA2anYzWDhHZ0NxV2NacU83YThNbllOb252UWhudF9ackQ5ek54bFdvQXc?oc=5",
-      "source": "뷰티 신제품 뉴스 검색",
-      "publishedAt": "2026-12-11T22:00:06+00:00",
-      "category": "beauty"
-    },
-    {
-      "id": "a5131471640d08e1fb84",
-      "title": "[금주핫템] 에이피 뷰티 '프라임 리저브' 클렌저·아이더 '폴라리스' - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXcHlPajF1c3NBWVNaZThRUUZGZmEtQmhRTWZ2S0taOV84M2dwZ3VrTVlTbnQ4dHRRZ2p2VTFHZElhSmtPbHRVcDZmU19WeEdHSkFQSEZUanF6OUXSAWBBVV95cUxNODRvU0FnYmpwMXNRZVBsLXdhYmYyZnc1MTVVUXl3aE8xZFVJeWZUTXJod1FtcHdmX0xjMFBsNmd3ZzF3N0REUXVfcEsxTWtrd19fWGlKLUZZTFowSDZVZTE?oc=5",
-      "source": "뷰티 신제품 뉴스 검색",
-      "publishedAt": "2026-12-11T22:00:06+00:00",
-      "category": "beauty"
-    },
-    {
-      "id": "cf5c1e6d9d742d9f2b96",
-      "title": "아모레퍼시픽 에이피 뷰티·아이더 등 금주 신제품 출시 - 데일리바이트(DAILY BYTE)",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWi16NlBCUFItODg2aURYaUhRMnREeTlJWDBqdy16VTVuUnVBMzdBbHU2d1lEbWRyNHh4WUpSVlc4Zm1tWVhKTEJpelVja25FSTM1b2ZIUWFqU3M1UFdOeklibXJHVktoZndGZFdUOHFGOEp0dEN2Vm5IZVFETFlxcENmbzJWQQ?oc=5",
-      "source": "뷰티 신제품 뉴스 검색",
-      "publishedAt": "2026-12-11T22:00:06+00:00",
-      "category": "beauty"
-    },
-    {
-      "id": "f61d51decfad06b634f5",
-      "title": "\"무신사로 갈아타영\"…무신사, CJ올리브영 저격 마케팅 펼치는 까닭 - 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KS0FxR2VaenpYeU9MMzZZZ2VDT1ZFcTlzcmNFUkl0dktjN2NnYjhfMmNzRXBGdFcwMWpYVWU2ME9hNWhWM0ctaldzMFNJREJJQ0FELV8waXNaNV95Wm96ctIBeEFVX3lxTE1sZmVtMG5URHNaZnhvd3JuTF96czFxSHY5Mjcxck5ZOVd0YVpwb3hXVnFTa1JmMGI3MkQ4cGQ3c1dJWnIwcnp0dmIzVk90NEpZNjR1bkFSZGVsYVVBNWN2Z193bGlMVE9Ga0d3OEN3S0FUbXdwQTM2NQ?oc=5",
-      "source": "올리브영 뉴스 검색",
-      "publishedAt": "2026-12-11T22:00:00+00:00",
-      "category": "beauty"
-    },
-    {
-      "id": "c2493d8246b2816debf0",
-      "title": "“연말 해외여행 떠나볼까”…항공업계, 특가 항공권 경쟁 ‘후끈’ - 이투데이",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RcmI0UG1sWFQ2bGh4OWxJbnZOQ2dOcDVxZzJZYVBGcHItSmZKamJWRWE4djR1b2dKOC1KUXlFaUhCQkx3clNhMzZIVzNhUG9EOGpCYw?oc=5",
-      "source": "여행 할인 뉴스 검색",
-      "publishedAt": "2026-12-11T22:00:00+00:00",
-      "category": "life"
-    },
-    {
-      "id": "e2aacdebe7e83fb60533",
-      "title": "구례 기념품 5~20% 할인…12월 빙구례스테이션에서 장 보는 법 - 여행픽",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tOEFoOW9vOFpyekFUQlVBdUJnNFJnWUFsWGRrZmxGVEg5TlVGNVYwZmZzRVZFQUJ4ZWRMNEcxbzd3SmF2MlI3RlZaczV4OUNQTTIwdVdxTlN2b3JJbmJ5NnU3dWdiSUZ5b2NZaA?oc=5",
-      "source": "여행 할인 뉴스 검색",
-      "publishedAt": "2026-12-11T22:00:00+00:00",
-      "category": "life"
-    },
-    {
-      "id": "c6691aa8084d794f7b03",
-      "title": "고용노동부 '산단 행복일터' 137개 기업 참여… 일·생활 균형 지원 - 베이비뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGczIwRmxQX0tuSTBtdE5yYnJxZmJ6Z0FHS29IYTdfWDB6NUJoTFZQRERRSjRhMG1hU1lDcHQtN0tsOU1BTm9PdXBUYzEyR3NqS2JMU3llV0doRDhQajYxTWF3YzZsLUhnb09xQw?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-11T18:21:56+00:00",
-      "category": "life"
-    },
-    {
-      "id": "d15c4bb3cf014f17ffbc",
-      "title": "도쿄역 이치반가이의 시세이도 팔러 야에스점, 2026년 12월 17일 리뉴얼 오픈 - 카페 공간 새단장, 과일 티와 야에스 한정 사블레 출시 - www.haveagood-holiday.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSFFJSl9BTHlnWXZBSzdPNk83TTJ1WW1hYmtsakJhaTFDQnE2amJBV1VlZWpISzJkZkc0ZHBlbEtFeWJrNW1RTUtMNEhUeVBWVDRXSC1fbmppbElaUlF3TlZfOXhCNVRWeE9SVVVwckdHR1plajMxUGhNMXktRk9HTWpKRUxKWEo5WVk5RnAwRU9qV1lyU2N5Nnd3?oc=5",
-      "source": "카페 신제품 뉴스 검색",
-      "publishedAt": "2026-12-11T18:15:40+00:00",
-      "category": "food"
-    },
-    {
-      "id": "3f7882b596f5b19fbaf2",
-      "title": "내 이름 적힌 신상 칸쵸 호빵 - 판다랭크",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAydGtzVWFfbXRzS3J4YUZIcC1MSVE0N25kckNnVnF1d3JMSVpxS1A4SW1BWkUtbTJ2Nk0tbEpYcmVYaHlUV1Vz?oc=5",
-      "source": "편의점 신상품 뉴스 검색",
-      "publishedAt": "2026-12-11T14:56:40+00:00",
-      "category": "food"
-    },
-    {
-      "id": "448b948c6d0cbb2f06f7",
-      "title": "상지대, 장학금부터 기숙사·취업까지…수험생 마음 잡는 '학생 중심 대학' - 강원신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrN3ZhU2owdkxjSWFPTVR4bTdkVmtGT2NTT2V1NEVGVUE5dTR2WlZ1VmtTWDBacTFaUHZhYVJxaDJaWktqck5vTzZYanRSdkVYZHRvMTlfWXFMX0pOQmtnNFRzVkxERm5h?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-11T12:37:53+00:00",
-      "category": "life"
-    },
-    {
-      "id": "61d2e0a24e415f70d9cf",
-      "title": "1억개 팔린 빵의 몰락…‘연세우유 우유생크림빵’ 대학 브랜드 이미지 타격",
-      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201880",
-      "source": "식품음료신문",
-      "publishedAt": "2026-12-11T10:28:54+00:00",
-      "category": "food"
-    },
-    {
-      "id": "7ee4e0da26dec34a458e",
-      "title": "요동치는 유단백질 시장…식품기업 원료 다변화 가속",
-      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201841",
-      "source": "식품음료신문",
-      "publishedAt": "2026-12-11T10:05:00+00:00",
-      "category": "food"
-    },
-    {
-      "id": "e19393f5ea1360b5db3e",
-      "title": "대만 ‘소재·CDMO’×한국 ‘품질·제형’…건기식 공급망 맞손",
-      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201875",
-      "source": "식품음료신문",
-      "publishedAt": "2026-12-11T09:56:23+00:00",
-      "category": "food"
-    },
-    {
-      "id": "75325bc2841c5c13dc69",
-      "title": "미국 연방정부 ‘초가공식품’ 첫 정의 초안 공개…‘사용 원료’로 판별",
-      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201842",
-      "source": "식품음료신문",
-      "publishedAt": "2026-12-11T09:48:27+00:00",
-      "category": "food"
-    },
-    {
-      "id": "3e2928ae9bdad2043756",
-      "title": "‘건강한 예쁨’ 정관장 이너제틱, 새 광고 모델에 안은진 발탁",
-      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201879",
-      "source": "식품음료신문",
-      "publishedAt": "2026-12-11T09:48:23+00:00",
-      "category": "food"
-    },
-    {
-      "id": "ea46fbdb6d4f2a316c38",
-      "title": "경북 안동농협, 전자랜드와 업무협약 - 농민신문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpRUxoSHVUV3VqYkplblU0VHNXWUJVX2E4elJ4NTNKSk1PV3FNLVhSMGVIZEhwaW1zd3F0YjNaOFBDV2kzNUlMaDNwZVZTNnByOGdVQ2YxOXBlZw?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-11T09:46:00+00:00",
-      "category": "life"
-    },
-    {
-      "id": "d0ef63f839850ac60662",
-      "title": "청계천 밝히는 바나나맛우유…빙그레, 연말연시 ‘복단지’ 에디션·축제 협업 전개",
-      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201878",
-      "source": "식품음료신문",
-      "publishedAt": "2026-12-11T09:45:57+00:00",
-      "category": "food"
-    },
-    {
-      "id": "527d08009d8b4852d665",
-      "title": "풀무원식품, 프리미엄 RMR 통합 브랜드 ‘본격’ 출범…외식 간편식 시장 정조준",
-      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201877",
-      "source": "식품음료신문",
-      "publishedAt": "2026-12-11T09:38:29+00:00",
-      "category": "food"
-    },
-    {
-      "id": "124fc73f83f5fb2f3ed2",
-      "title": "제너시스BBQ 신메뉴 ‘쏘이뿜’ 흥행 돌풍…출시 7일 만에 15만 마리 팔려",
-      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201876",
-      "source": "식품음료신문",
-      "publishedAt": "2026-12-11T09:32:03+00:00",
-      "category": "food"
-    },
-    {
-      "id": "2bc5d81d74e648954949",
-      "title": "중국 패키지여행에 쇼핑센터 싹 빠진다…과감한 결정 내린 여행사는?",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500913",
-      "source": "여행신문",
-      "publishedAt": "2026-12-11T09:30:00+00:00",
-      "category": "life"
-    },
-    {
-      "id": "b95056df60c463dc120b",
-      "title": "[리테일 인사이드] BBQ·오뚜기·아웃백·무신사 뷰티, 신제품·신규 매장 성과 공개 - 한국면세뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnTVBCNER1VF9ZS1BBWnNzQjFuNFNER2xiZlFvQUNYTThIT1hGWkxhQUgtY205OUw3NktoUFRVYVg4Ylh1S1ZDMjl5V0NmMFFBUkpIeVFJdUs3cnROQ0M1MUpmdjREejlQbXc?oc=5",
-      "source": "뷰티 신제품 뉴스 검색",
-      "publishedAt": "2026-12-11T08:31:00+00:00",
-      "category": "beauty"
-    },
-    {
-      "id": "1a488c9c001d1d81a575",
-      "title": "안동농협, 전자랜드와 손잡고 조합원 생활복지 확대...전국 전자랜드 이용시 할인 혜택 - 안동인터넷뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xY1FYaTB4NHZmZUJxZUtkeElKOVV2Q2pXMktJSnVnUS05dGtfN29GQk5aOW1RYVo2bjlWZnJZeTR3X0pSWk1ZVVVDbk9kSnUzZEhrZnlhYVI4NlR5SFY1bHBsLXd3QzdQZ2c?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-11T08:24:35+00:00",
-      "category": "life"
-    },
-    {
-      "id": "5d01eea907f75e3d53aa",
-      "title": "IBK기업은행, 성인 직업체험 '키즈아니야'서 나라사랑카드 현장 발급 - 공감신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sbDVDYVVZd1lROXctRlFYTy1qdktKdWtCSWtrclN5WklLTkRVZnUtZHRaZklncjdoQmk5Qzg0bk43TE02Rml5UUFFel9EYXZvQ0llN3cwcEw2Vm42akU3bVJYSklaWkhH?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-11T08:17:09+00:00",
-      "category": "life"
-    },
-    {
-      "id": "01b55f0585ffa8a8d05f",
-      "title": "IBK기업은행, 성인 직업 체험 행사 ‘키즈아니야’서 나라사랑카드 발급 이벤트 실시 - 내외경제TV",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XeXVSR01nSjA0S2I1cWNMVGlsbUlpcTEzVEFoaEJCQklFeWNPWW1QUEk5VHg1TE9SMzJicVQwaENkdmVRNGN5NURnX2lHWlR4SzVJVzhUTkg0RXhmM0dDSnJqVGx5Z3l3ZDhz?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-11T08:13:38+00:00",
-      "category": "life"
-    },
-    {
-      "id": "4b7b52da4e4284483448",
-      "title": "올리브영엔 \"갈아타영\", 유니클로엔 \"고맙제\"…무신사의 '도발'? [영상] - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JdmwtT3hWNHk0TGNEWHNRZEo0clBobGl5a21BelNnMTlleU1UU0R6bTlPUzY5UFU1STI2R0w3VDdXb253czl1a1l5aGpmTVdfVENjSmU1ZU5Xdw?oc=5",
-      "source": "올리브영 뉴스 검색",
-      "publishedAt": "2026-12-11T08:13:17+00:00",
-      "category": "beauty"
-    },
-    {
-      "id": "a4fec710073c2b8d7093",
-      "title": "IBK기업은행, 키자니아서 나라사랑카드 현장 발급 이벤트…전역자도 대상 - 파이낸셜투데이",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DbmV1SXRpTzAtYXJGc3VJeWtXQm05RGFzZ0VwYnZSeG1Id3lYYXduVl9GakNaM0o5WFVOX0RxQWxrSEgyVWRGZ2tPOEFNNjNGaVNGNWNnTm11OWJDbl9td2lyTTZqcjZIelQybFZB0gFuQVVfeXFMTkNuZXVJdGlPMC1hckZzdUl5a1dCbTlEYXNnRXBidlJ4bUh3eVhhd25WX0ZqQ1ozSjlYVU5fRHFBbGtISDJVZEZna084QU02M0ZpU0Y1Y2dObXU5YkNuX213aXJNNmpyNkh6VDJsVkE?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-11T08:11:00+00:00",
-      "category": "life"
-    },
-    {
-      "id": "3916c47cc7d4450792ff",
-      "title": "CU, SNS 인기 디저트 ‘머랭롤’ 업계 최초 출시 - 싱글리스트",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsZ1pGSnBfYjh6cTdJWXVRZkRFSmRVSWUyckFNdFhNOXRUVXhiWjh3V2p5dDYwZ2ZxVi1vSDJQSmVfbGl0ZVd0Nmxnd1owRXZpTFBQQkxpMlh5Z1lsa21wVUJXRy1WZw?oc=5",
-      "source": "디저트 출시 뉴스 검색",
-      "publishedAt": "2026-12-11T08:00:00+00:00",
-      "category": "food"
-    },
-    {
-      "id": "70e9c734da981d841c1c",
-      "title": "동아제약, 오쏘몰 포켓몬 기획팩 2종 출시 및 올리브영 행사 - 퍼블릭뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5faWRsbk1jdUpTSmx6MVRRQ3hVRjYyX0RxQlJabGZMMnRqSVpSUzA5aDhFM2JqeEFEMjExSG9YNWQ4dDVPUDg3QVNkclZreTJDVVY3bWhZczN1NFNub2hTcUZUT1FwRjdnTmc?oc=5",
-      "source": "올리브영 뉴스 검색",
-      "publishedAt": "2026-12-11T08:00:00+00:00",
-      "category": "beauty"
-    },
-    {
-      "id": "baf44f14e5c39a8aef7e",
-      "title": "기초생활수급자 자동차재산 기준 완화... \"수급 혜택 받는 가구 늘어날 것\" - :: 위즈경제 ::",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwdFdVanBHVHFsZjRLMHAzZC1seFpReHc1ZlRhS3gzY1VmMmM5bEh4OVdsQW16SE9qMXRmQUZSbWY0WVZ5b0ppTThEYkZHTU1GVkJSbg?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-11T08:00:00+00:00",
-      "category": "life"
-    },
-    {
-      "id": "19ab59d7c730328df072",
-      "title": "올리브영 독주에 도전장 낸 무신사…K뷰티 유통 패권 경쟁 - 대한데일리",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CZWdSVlJUbWo2Yml1aWdHWkg5NUFZa2xNUENaWVU0aXJXT0ItLTQ5ZjViNUJrN3MtcngxU3dkamlNZmRYbjlzVElFcVhhQnYwNzQ2SXFFZVRNM0F3VjBOaVNYWmowWEdFSkc4?oc=5",
-      "source": "올리브영 뉴스 검색",
-      "publishedAt": "2026-12-11T07:55:46+00:00",
-      "category": "beauty"
-    },
-    {
-      "id": "367fe085363b4244ce4b",
-      "title": "안동농협, 전자랜드와 손잡고 조합원 혜택 확대 - 안동인터넷신문",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qNEk1RkNNR2ZRZDhfQ1diMGM3NFFRV2trdVp1ajhhX3hiWjVuOHdwWWl5MFdLZXhvcUQtRlY2N1k1M2RmdV9iY2hPZXFwMHMxaUJhckpQR01HYzV0WkpBTlhSaURiclRwaGUzNHdB?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-11T07:51:36+00:00",
-      "category": "life"
-    },
-    {
-      "id": "d801d1a4a70d47d98ae4",
-      "title": "카페인중독, '겹겹이 와그작 초코 찹쌀떡' 출시… 떡 디저트 수요 공략 - 시선뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YWmoxY2kyZzhHYXBPenphbHphd2kyZzRxQTZrMjdlTHkxZjVpLWU2bFoxcU5PMXQ3RDhRZFRlQXBobldSWmlMcklHb2x4bGdxNlNXTHFWMDNiLUFneHZ5cmxGVFZ6RklJODdXRGxn0gFyQVVfeXFMUE5FTnBLbHVSNTRmeUJmMXNGd185d0pfdjZKZ3pQQWJYMUZKR0pnamVHMzlmTklPNFppUlNnZVNvbzFPM3NrdWlaQ0tmR05LT1c1Y2dBZ1VaRWNucE96V2xiWk9pc2lYTUdfaS00cGwyU0ZB?oc=5",
-      "source": "카페 신제품 뉴스 검색",
-      "publishedAt": "2026-12-11T07:51:30+00:00",
-      "category": "food"
-    },
-    {
-      "id": "4a52f9a64e1d94213958",
-      "title": "안동농협, 전자랜드와 조합원 가전제품 구매 혜택 확대 - 시사포커스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YazRCWWd4bDdLX3gxSXJISTRlWjNZVG02anZwM2hqbmV6ZlhBbXg3YU1XVHBPdjk5R3RJMm1qdWhxUWZHQnJMeUxDREdTdFN5MzdIMEpXc0dPVDVyXzdYcUZ0ZFVET21DZXc3a2JQZw?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-11T07:51:19+00:00",
-      "category": "life"
-    },
-    {
-      "id": "760e9d70ac9a58c1a2d8",
-      "title": "IBK기업은행, 성인 직업 체험 행사서 나라사랑카드 발급 이벤트 - BBS",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPVVdJWFpGOUpvcTVVMEVlS3ZUUXlZaUgwdUFkX2xuRnV4bnZJZUhWaHVaMjM1RTdpaG16emgyaWUxLTd6TzZiclZreUhFZ0xrekhvS1lDdDBxeHhJcGt1bjd4WjJpd0lhRm04?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-11T07:50:05+00:00",
-      "category": "life"
-    },
-    {
-      "id": "90b7c451087d00987c85",
-      "title": "IBK기업은행, 키자니아서 나라사랑카드 현장 발급 이벤트…전역자도 대상 - 파이낸셜투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIT2dqZ0ZSSWx4QzhabExsYXFrVkwxSW9LbkZ6anhoMUdGYm5QMjhJWmt6TElvbVpwUFdHWGVOZEpPNGE2bEpDdmVKamVPdFg0TkRGd1BqUGpEbmx3d0JGZDhnZmxhX3hQSWfSAW5BVV95cUxOQ25ldUl0aU8wLWFyRnN1SXlrV0JtOURhc2dFcGJ2UnhtSHd5WGF3blZfRmpDWjNKOVhVTl9EcUFsa0hIMlVkRmdrTzhBTTYzRmlTRjVjZ05tdTliQ25fbXdpck02anI2SHpUMmxWQQ?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-11T07:41:00+00:00",
-      "category": "life"
-    },
-    {
-      "id": "951a4090f67df508a13e",
-      "title": "KB금융, 소비자생활협동조합 AX 전환에 10억 원 지원 - BBS",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzOGJQOGRJN0xLSnJhNlIwZkJiM3M5SnU3MEtoaC1Wd0lQUk8xWGRONWt1dXR4dzBQQks2dHZ2UDdlemQtdzNaY25NSFk5bElJdkVvV2xPYXNrTG81bzYybXdiM01qU3ptTFVZ?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-11T07:27:18+00:00",
-      "category": "life"
-    },
-    {
-      "id": "1e3b477895627f0327a7",
-      "title": "내용증명 보낸 무신사, 반박 나선 올리브영…‘입점 방해’ 의혹 두고 ‘정면충돌’ - 시사오늘",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuTzQ1d0dzZDhvZkxobnc2NHozajVQdVhuOGJtNDRsdldmQU9zRUhxMEVFYjdpRHRZby1wQmhoUlNfelNBTUxHMzVnYnRHcHRVN0xiTGZWSW1SNnVSN01yLUFHUWliVHV2Y2Fv?oc=5",
-      "source": "올리브영 뉴스 검색",
-      "publishedAt": "2026-12-11T07:22:27+00:00",
-      "category": "beauty"
-    },
-    {
-      "id": "e40985f44748d6d81a5a",
-      "title": "[은행 Talk Talk] KB금융, 소비자생활협동조합 AI 전환 지원 外 - DealSite경제TV",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCSUZ6cWd1YXk2RTJhZTVRemEtSXYyMXRPOGw0X1Bhei1hcWVTcDhKWnFfczc5c2RwRXpXZXBQX1ZDZ0RwZFJ3YXdudTdzRVdLY2xQY0Rn?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-11T07:17:47+00:00",
-      "category": "life"
-    },
-    {
-      "id": "40eb7a20519f415f1835",
-      "title": "CJ프레시웨이, 디저트용 과일 매출 증가… 해태제과·삼립·오뚜기 디저트 신제품 출시 - 비즈트리뷴",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJUU1EZC0yOGxmQy1NOEJtcS1oZlJWRTh5aEVPX21oY3hRa1FmWk01OGVqTWZIUVFndWdENjhxbkM1RFBob2E0T3gyeGFMUjJ3Q3BwcjFVZ3BCSUF1OGZadVNEaThuQ08yeS1jWmtOcnI?oc=5",
-      "source": "디저트 출시 뉴스 검색",
-      "publishedAt": "2026-12-11T07:17:33+00:00",
-      "category": "food"
-    },
-    {
-      "id": "bb54a353a092339e84fc",
-      "title": "KB금융, 소비자생활협동조합 인공지능 전환에 10억 지원 - 직썰",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Kd3RXd0FXQjlBLVNPN2RZX0xWM2hlbzR6NHNlbEJnZDhJa09pZnhiSnE0ODdhNTVZZ2dZQnJ2T3lqTUhZRkwtYWhfX2VlNnFQaTFBTXdqajkzQ0FVb1ZRLV8zbWNKcFNS0gFsQVVfeXFMT1FQc0lDR3hiUU41LUNiRk1hWXg4bjEtYzRRdHpJS2NOckpjUlZjN3NSMElvMUMzZmhtdGNSYWYtNE1SWWg2QmtHZWRxcllEdW4yRy1zdGdMSE9aczFtWlFzLVVwc2s3alRNb3Nf?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-11T07:12:36+00:00",
-      "category": "life"
     }
   ],
   "feeds": [
@@ -2812,22 +2812,22 @@
     {
       "id": "thinkfood",
       "status": "ok",
-      "items": 50
+      "items": 47
     },
     {
       "id": "coffee-new",
       "status": "ok",
-      "items": 28
+      "items": 31
     },
     {
       "id": "convenience-new",
       "status": "ok",
-      "items": 22
+      "items": 19
     },
     {
       "id": "dessert-new",
       "status": "ok",
-      "items": 53
+      "items": 50
     },
     {
       "id": "jangup",
@@ -2847,17 +2847,17 @@
     {
       "id": "fashion-new",
       "status": "ok",
-      "items": 20
+      "items": 18
     },
     {
       "id": "oliveyoung",
       "status": "ok",
-      "items": 88
+      "items": 84
     },
     {
       "id": "travel-times",
       "status": "ok",
-      "items": 32
+      "items": 30
     },
     {
       "id": "travel-daily",
@@ -2867,17 +2867,17 @@
     {
       "id": "travel-sale",
       "status": "ok",
-      "items": 59
+      "items": 63
     },
     {
       "id": "living-new",
       "status": "ok",
-      "items": 25
+      "items": 22
     },
     {
       "id": "discount-new",
       "status": "ok",
-      "items": 62
+      "items": 65
     }
   ]
 }
