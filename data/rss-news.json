@@ -1,7 +1,95 @@
 {
-  "checkedAt": "2026-12-21T00:49:48.401454+00:00",
+  "checkedAt": "2026-12-21T11:18:17.675630+00:00",
   "days": 7,
   "items": [
+    {
+      "id": "dedacdb3187800caa302",
+      "title": "농정원, 닷새간 펼쳐진 ‘2026 농정원 FESTA’ 성료",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201950",
+      "source": "식품음료신문",
+      "publishedAt": "2026-12-21T10:30:21+00:00",
+      "category": "food"
+    },
+    {
+      "id": "60e4ad3e152dc0c224c3",
+      "title": "과·채 부족한 한국인…‘KCA 주스’ 꾸준한 섭취 필요",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201949",
+      "source": "식품음료신문",
+      "publishedAt": "2026-12-21T10:21:15+00:00",
+      "category": "food"
+    },
+    {
+      "id": "74c9e861e825eb30597c",
+      "title": "무료배달 폐지 시 주문 ‘반토막’ 66.8%…이탈 수요, 외식 대신 집밥·간편식으로",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201948",
+      "source": "식품음료신문",
+      "publishedAt": "2026-12-21T10:20:33+00:00",
+      "category": "food"
+    },
+    {
+      "id": "61f37fe53858a1893411",
+      "title": "롯데칠성음료, 소주 ‘새로’ 용궁편 광고 온에어…별주부전 품은 세계관 확장",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201947",
+      "source": "식품음료신문",
+      "publishedAt": "2026-12-21T10:18:21+00:00",
+      "category": "food"
+    },
+    {
+      "id": "e77da0beedd4ebed28c4",
+      "title": "뚜레쥬르, K-포도 날개 달고 뉴욕·LA서 완판 행렬",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201945",
+      "source": "식품음료신문",
+      "publishedAt": "2026-12-21T09:47:27+00:00",
+      "category": "food"
+    },
+    {
+      "id": "8a78c5ec136a5d66794d",
+      "title": "농심 라이필, 6조 中 이너뷰티 시장 본격 진출",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201946",
+      "source": "식품음료신문",
+      "publishedAt": "2026-12-21T09:45:19+00:00",
+      "category": "food"
+    },
+    {
+      "id": "2e1e71e4cf74d78370f4",
+      "title": "빙그레, ‘그란폰도’ 참가비 1억 2000만 원 전액 기부…공주·부여·청양 상생 실천",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201944",
+      "source": "식품음료신문",
+      "publishedAt": "2026-12-21T09:43:47+00:00",
+      "category": "food"
+    },
+    {
+      "id": "bed0f7d4c2d2408887df",
+      "title": "[12/21 오늘의 새상품] 티젠 ‘콤부차 위클리팩’, 맘스터치 ‘옛날통닭·로스트치킨’, 공차코리아 ‘허니 오미자배티’",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201943",
+      "source": "식품음료신문",
+      "publishedAt": "2026-12-21T09:34:44+00:00",
+      "category": "food"
+    },
+    {
+      "id": "ff4431f810d925860ed1",
+      "title": "‘알룰로스’수출, 인허가·표시 장벽에 막히나",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201914",
+      "source": "식품음료신문",
+      "publishedAt": "2026-12-21T07:55:00+00:00",
+      "category": "food"
+    },
+    {
+      "id": "a2af43172b9cf8acc005",
+      "title": "2027년 우리나라 국가 식품안전 정책 방향에 대한 생각-하상도의 식품 바로보기(459)",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201825",
+      "source": "식품음료신문",
+      "publishedAt": "2026-12-21T07:46:00+00:00",
+      "category": "food"
+    },
+    {
+      "id": "1d88f28d4f4237ad3dba",
+      "title": "소비자 안전을 위한 정확한 정보 전달이 식품 표시의 기본-C.S 칼럼(573)",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201928",
+      "source": "식품음료신문",
+      "publishedAt": "2026-12-21T07:40:00+00:00",
+      "category": "food"
+    },
     {
       "id": "8aa5aff8d05b7236625b",
       "title": "SKT, 연말 맞아 외식 최대 50% 할인…해외 로밍 혜택도 확대 - 뉴스핌",
@@ -2675,14 +2763,6 @@
       "category": "beauty"
     },
     {
-      "id": "33b6ceec33c008792b89",
-      "title": "디저트 먹으러 ‘버거킹’ 간다 - 이뉴스투데이",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2eWhqR1BUaUFZWlY5YjNrZUpadjF4MTVhQ2s5bEJmc2NLYmhLLVdTWmFZXzhoRGdrM2ozaWZPRDJEUXl6VHlYQTRka3plaDI5ZUNocHdDQW1vZ254RFRsd3hnVmtVSHU3YXpwYkxvX3LSAXRBVV95cUxORmlLQU1yOENWU2ZQUGZsMW5sUWVDVVBQNElKNFBvUTVzdVpieFEyZzU1bFc4ZE1TLWtjVnZXQUlGTllaNEhkUk9lRzljdkMzeXM4akNiS1BXeVM3MXI5WVJUSjYwb2RjcGtkM0Rnd2dtTDVkSA?oc=5",
-      "source": "디저트 출시 뉴스 검색",
-      "publishedAt": "2026-12-17T00:10:00+00:00",
-      "category": "food"
-    },
-    {
       "id": "da5827d6d55c67db60b5",
       "title": "선택지 넓어지는 오스트리아 여행…내년 5월 신규 취항",
       "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500950",
@@ -2707,100 +2787,20 @@
       "category": "life"
     },
     {
+      "id": "33b6ceec33c008792b89",
+      "title": "디저트 먹으러 ‘버거킹’ 간다 - 이뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2eWhqR1BUaUFZWlY5YjNrZUpadjF4MTVhQ2s5bEJmc2NLYmhLLVdTWmFZXzhoRGdrM2ozaWZPRDJEUXl6VHlYQTRka3plaDI5ZUNocHdDQW1vZ254RFRsd3hnVmtVSHU3YXpwYkxvX3LSAXRBVV95cUxORmlLQU1yOENWU2ZQUGZsMW5sUWVDVVBQNElKNFBvUTVzdVpieFEyZzU1bFc4ZE1TLWtjVnZXQUlGTllaNEhkUk9lRzljdkMzeXM4akNiS1BXeVM3MXI5WVJUSjYwb2RjcGtkM0Rnd2dtTDVkSA?oc=5",
+      "source": "디저트 출시 뉴스 검색",
+      "publishedAt": "2026-12-17T00:10:00+00:00",
+      "category": "food"
+    },
+    {
       "id": "5da4718d5298832152ed",
       "title": "올리브영·무신사, ‘입점 방해’ 공방 속 홍대·성수서 뷰티 정면 대결 - 코리아리포트",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wRkluS2xNYTQ2dHc3SzRiM3BDS2RDUVZGeFlrbWM3QUNKeXo3YTZqZkZlOVB2ZS1QUUl6a2kzRjVtLXFJUEZiaXdmZHNoOGNpZ05udnZvVkNBV3hVQlFzS2ExZjJhSDlBMnVjZjRraDI?oc=5",
       "source": "올리브영 뉴스 검색",
       "publishedAt": "2026-12-17T00:09:24+00:00",
       "category": "beauty"
-    },
-    {
-      "id": "fb779a1c817edac5f106",
-      "title": "MICE 인력양성 교육 4,000명 돌파…인기 비결은?",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500949",
-      "source": "여행신문",
-      "publishedAt": "2026-12-17T00:05:00+00:00",
-      "category": "life"
-    },
-    {
-      "id": "31f50345eadb98e81d2b",
-      "title": "보험GA협회, 회원사 경영지원위한 법률복지 서비스 시행 - 보험신보",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QVkpjLWJaM1I1NV9uLXhhTm5YdlNjTnRjM2dzTXd6N2x6SXg2N3pqSEU0X1RGWkY5elhFREpsMC1LVWEwaG5OV25XbWdTajhzZkxCcjJhY0FueWNPMG10QzdFNmlTal9BUnZv?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-17T00:00:00+00:00",
-      "category": "life"
-    },
-    {
-      "id": "88cf8449c7bdec5deb67",
-      "title": "레스토랑 메뉴가 카페에…팀홀튼, '케이준 치킨 라자냐' 출시 - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JNGRmQ2FJdDdueDYtNHYzb0s2Z1NhdUtBUC1JZGt6WG43emxrNVNoMmVsU2xEMEJQb19mQWNjNzN4Y2IzbkN1WWZpdU9QeVp5X2laWFZBeGRCVDZNa3gw?oc=5",
-      "source": "카페 신제품 뉴스 검색",
-      "publishedAt": "2026-12-16T23:46:47+00:00",
-      "category": "food"
-    },
-    {
-      "id": "dce1e103e7e536ac04f3",
-      "title": "두마로(DUMARO), 다양한 로고 디자인의 신상 코튼 볼캡 3종 출시 - 바끄로뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQVkNzQnZJamEwc19UaUZma05ROFFMR3hwR3dZMEp5QnR4enBqMmxUdUhRVUVGTGcxdWhtSUJaOEZIV2NzNElEYzROWUREbzRfLUpqZUhUa05oSXViZUdlRlNWTUIxNkE?oc=5",
-      "source": "패션 신상 뉴스 검색",
-      "publishedAt": "2026-12-16T23:39:37+00:00",
-      "category": "beauty"
-    },
-    {
-      "id": "d8580d3cd4c15a8dd0ef",
-      "title": "마이리얼트립, 마쓰야마행 항공권·숙소 할인 프로모션 - 레저신문",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QUmcwcWtOWElud1JQNUNtVEduOENMXzl1VFpCX0tQMGp2RDFUX3djc2pjRlJPTTVkdkRjZGN1ZHlrclZWX2xxT3BtYll3NWtQckhMUWNPaDM0UWJINzhabGlWY1U5MzUyakNTX18ycw?oc=5",
-      "source": "여행 할인 뉴스 검색",
-      "publishedAt": "2026-12-16T23:23:00+00:00",
-      "category": "life"
-    },
-    {
-      "id": "e9a16356a765ecbafd62",
-      "title": "무신사·올리브영 '뷰티 대전' 격화…내용증명에서 공정위 면담까지 - https://www.ppss.kr/",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CWll1dExkaFhUdnFJVTBSMDQtWmxjSy03TGtDd1Z4bDBWM1pwbFpkek1uaUVNSW15SnQ0TFJqWXFPU1JjUW5wZW01TGdONnotV2dxbmZrWjZWeDE4T1dSX2RSekY?oc=5",
-      "source": "올리브영 뉴스 검색",
-      "publishedAt": "2026-12-16T23:22:58+00:00",
-      "category": "beauty"
-    },
-    {
-      "id": "9db6bb49d146eabee25d",
-      "title": "신안교육지원청, 학교 밖 청소년에 생활물품 전달…\"AI 시대 배움의 경계 없어\" - 베이비뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKblo2XzRWZFFKdjBLNUY0Q3Q3bk14V05Md1BZT3oxNDVLZTJla05OdjRzbkl3R0ZqRFZZV2pGSXlobzFIWkhkRTd2dU1XSEl4NTBRaDJ4TlhsUnJlVEFWajZJcUVfVjB4YkEySg?oc=5",
-      "source": "생활 혜택 뉴스 검색",
-      "publishedAt": "2026-12-16T23:10:55+00:00",
-      "category": "life"
-    },
-    {
-      "id": "7b3062597beda784cefb",
-      "title": "매머드커피, 뱅쇼·군고구마·초콜릿 활용한 ‘겨울 메뉴 3종’ 선봬 - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05MXplbl90YngwTnBORTJmLVZvOUZHaUxEbGJMcmlLNW1JQXJwNE1yM0VxZUgxRUpaaElpdEJ1R2dDQVRzcnFWMzBYSzZnbk95ZE13YzVR?oc=5",
-      "source": "카페 신제품 뉴스 검색",
-      "publishedAt": "2026-12-16T23:00:00+00:00",
-      "category": "food"
-    },
-    {
-      "id": "ae3dc65129e43640ca2f",
-      "title": "매머드커피, 뱅쇼·군고구마·초콜릿 활용한 ‘겨울 메뉴 3종’ 선봬 - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0wUjlpUWdDZFNTSzZaRnF5RjBZYUFhWHk3NHQxdWlQYlVXalFnbEVrRlBmU1lLQ0xYamFVaE93dWxpdlJMN0E?oc=5",
-      "source": "디저트 출시 뉴스 검색",
-      "publishedAt": "2026-12-16T23:00:00+00:00",
-      "category": "food"
-    },
-    {
-      "id": "b76fd5c40c1b2d3f2b1d",
-      "title": "‘신상녀’ 서인영이 17년 전 문 연 압구정 옷가게…父 “돈만 한 3억 손해 봤다” - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB5Y0gzRkx0VGNxNm1iMnRBaFVYQlg1M2huVnFIRFlXU1JNNnhibDMzU3pwcXM4REtHLTBiQmExaDAwWEljX2tnUlQyWGxwSWR6RXhqWnIzZw?oc=5",
-      "source": "패션 신상 뉴스 검색",
-      "publishedAt": "2026-12-16T22:28:45+00:00",
-      "category": "beauty"
-    },
-    {
-      "id": "1f912801fb1998babaaa",
-      "title": "[창간 11주년 특집] 글로벌 트래블테크 기업들의 전략",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73055",
-      "source": "트래블데일리",
-      "publishedAt": "2026-12-16T21:41:09+00:00",
-      "category": "life"
     }
   ],
   "feeds": [
@@ -2812,22 +2812,22 @@
     {
       "id": "thinkfood",
       "status": "ok",
-      "items": 44
+      "items": 48
     },
     {
       "id": "coffee-new",
-      "status": "ok",
-      "items": 33
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "convenience-new",
-      "status": "ok",
-      "items": 10
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "dessert-new",
-      "status": "ok",
-      "items": 66
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "jangup",
@@ -2841,18 +2841,18 @@
     },
     {
       "id": "beauty-new",
-      "status": "ok",
-      "items": 70
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "fashion-new",
-      "status": "ok",
-      "items": 11
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "oliveyoung",
-      "status": "ok",
-      "items": 62
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "travel-times",
@@ -2866,18 +2866,18 @@
     },
     {
       "id": "travel-sale",
-      "status": "ok",
-      "items": 71
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "living-new",
-      "status": "ok",
-      "items": 24
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "discount-new",
-      "status": "ok",
-      "items": 75
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
     }
   ]
 }
