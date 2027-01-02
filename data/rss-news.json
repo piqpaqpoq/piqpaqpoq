@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T11:56:05.157085+00:00",
+  "checkedAt": "2027-01-02T02:18:32.732240+00:00",
   "days": 7,
   "items": [
     {
@@ -2816,18 +2816,18 @@
     },
     {
       "id": "coffee-new",
-      "status": "ok",
-      "items": 27
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "convenience-new",
-      "status": "ok",
-      "items": 17
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "dessert-new",
-      "status": "ok",
-      "items": 57
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "jangup",
@@ -2841,18 +2841,18 @@
     },
     {
       "id": "beauty-new",
-      "status": "ok",
-      "items": 55
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "fashion-new",
-      "status": "ok",
-      "items": 12
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "oliveyoung",
-      "status": "ok",
-      "items": 50
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "travel-times",
@@ -2866,18 +2866,18 @@
     },
     {
       "id": "travel-sale",
-      "status": "ok",
-      "items": 68
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "living-new",
-      "status": "ok",
-      "items": 16
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "discount-new",
-      "status": "ok",
-      "items": 53
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
     }
   ]
 }
